@@ -1,0 +1,645 @@
+[21:43:21] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.5+11-LTS; Eclipse Adoptium Temurin-21.0.5+11) on Linux 5.15.0-121-generic (amd64)
+[21:43:21] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) for Minecraft 1.21.4
+[21:43:21] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[21:43:22] [ServerMain/INFO]: [PluginInitializerManager] Initialized 29 plugins
+[21:43:22] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - EconomyShopGUI (6.13.2)
+[21:43:22] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (28):
+ - AdvancedAchievements (9.3), BentoBox (3.5.0), BetterRTP (3.6.13), Citizens (2.0.37-SNAPSHOT (build 3760)), DeathMessages (1.4.20), DecentHolograms (2.9.1), DeluxeMenus (1.14.1-Release), Essentials (2.21.2-dev+5-4ab3bbc), EssentialsChat (2.21.2-dev+5-4ab3bbc), EssentialsSpawn (2.21.2-dev+5-4ab3bbc), EssentialsWarpGUI (3.1), GadgetsMenu (4.18.0), Images (2.5.5), ItemJoin (6.1.3-RELEASE-b1085), LuckPerms (5.5.8), MyCommand (5.7.4), PlaceholderAPI (2.11.6), RealScoreboard (1.5.6), ServerListPlus (3.5.0), TAB (5.2.2), Vault (2.12.0), ViaBackwards (5.4.3-SNAPSHOT), ViaRewind (4.0.8), ViaVersion (5.5.0-SNAPSHOT), VoidGen (2.2.1), VoidTeleport (2.4.5), WorldEdit (7.3.14+7149-8bea01b), WorldGuard (7.0.13+82fdc65)
+[21:43:25] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21:43:26] [ServerMain/INFO]: Loaded 1370 recipes
+[21:43:26] [ServerMain/INFO]: Loaded 1481 advancements
+[21:43:26] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[21:43:26] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 125.0ms
+[21:43:26] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[21:43:26] [Server thread/INFO]: Loading properties
+[21:43:26] [Server thread/INFO]: This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[21:43:26] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[21:43:26] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:43:26] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:43:27] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[21:43:27] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[21:43:27] [Server thread/INFO]: Default game type: SURVIVAL
+[21:43:27] [Server thread/INFO]: Generating keypair
+[21:43:27] [Server thread/INFO]: Starting Minecraft server on 209.192.149.196:25648
+[21:43:27] [Server thread/INFO]: Using epoll channel type
+[21:43:27] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[21:43:27] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loading 5 libraries... please wait
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/ch/ethz/globis/phtree/phtree/2.8.1/phtree-2.8.1.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/joml/joml/1.10.8/joml-1.10.8.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/it/unimi/dsi/fastutil/8.5.15/fastutil-8.5.15.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-platform-bukkit/4.3.3/adventure-platform-bukkit-4.3.3.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-platform-api/4.3.3/adventure-platform-api-4.3.3.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.3/adventure-text-serializer-bungeecord-4.3.3.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-text-serializer-legacy/4.13.1/adventure-text-serializer-legacy-4.13.1.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-nbt/4.13.1/adventure-nbt-4.13.1.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/jetbrains/annotations/24.0.1/annotations-24.0.1.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-text-serializer-gson/4.13.1/adventure-text-serializer-gson-4.13.1.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-platform-facet/4.3.3/adventure-platform-facet-4.3.3.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-platform-viaversion/4.3.3/adventure-platform-viaversion-4.3.3.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-text-minimessage/4.17.0/adventure-text-minimessage-4.17.0.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-api/4.17.0/adventure-api-4.17.0.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/net/kyori/adventure-key/4.17.0/adventure-key-4.17.0.jar
+[21:43:27] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loading 5 libraries... please wait
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/mysql/mysql-connector-java/8.0.27/mysql-connector-java-8.0.27.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/com/google/protobuf/protobuf-java/3.11.4/protobuf-java-3.11.4.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/mariadb/jdbc/mariadb-java-client/3.0.5/mariadb-java-client-3.0.5.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/postgresql/postgresql/42.2.18/postgresql-42.2.18.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/checkerframework/checker-qual/3.5.0/checker-qual-3.5.0.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/mongodb/mongodb-driver/3.12.12/mongodb-driver-3.12.12.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/mongodb/bson/3.12.12/bson-3.12.12.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/mongodb/mongodb-driver-core/3.12.12/mongodb-driver-core-3.12.12.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.jar
+[21:43:28] [Server thread/INFO]: [SpigotLibraryLoader] [BentoBox] Loaded library /home/minecraft/multicraft/servers/server2679238/default/libraries/org/slf4j/slf4j-api/2.0.0-alpha1/slf4j-api-2.0.0-alpha1.jar
+[21:43:28] [Server thread/WARN]: [EconomyShopGUI] Loading Paper plugin in the legacy plugin loading logic. This is not recommended and may introduce some differences into load order. It's highly recommended you move away from this if you are wanting to use Paper plugins.
+[21:43:28] [Server thread/INFO]: [VoidGen] Loading server plugin VoidGen v2.2.1
+[21:43:28] [Server thread/INFO]: [VoidTeleport] Loading server plugin VoidTeleport v2.4.5
+[21:43:28] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.11.6
+[21:43:28] [Server thread/INFO]: [Images] Loading server plugin Images v2.5.5
+[21:43:28] [Server thread/INFO]: [AdvancedAchievements] Loading server plugin AdvancedAchievements v9.3
+[21:43:28] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.5.0-SNAPSHOT
+[21:43:28] [Server thread/INFO]: [ViaVersion] ViaVersion 5.5.0-SNAPSHOT is now loaded. Registering protocol transformers and injecting...
+[21:43:28] [Via-Mappingloader-0/INFO]: [ViaVersion] Loading block connection mappings ...
+[21:43:28] [Via-Mappingloader-0/INFO]: [ViaVersion] Using FastUtil Long2ObjectOpenHashMap for block connections
+[21:43:28] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[21:43:28] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[21:43:29] [Server thread/INFO]: [ViaRewind] Registering protocols...
+[21:43:29] [Server thread/INFO]: [ServerListPlus] Loading server plugin ServerListPlus v3.5.0
+[21:43:29] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.4.3-SNAPSHOT
+[21:43:29] [Server thread/INFO]: [ViaRewind] Loading server plugin ViaRewind v4.0.8
+[21:43:29] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.8
+[21:43:29] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[21:43:29] [Server thread/INFO]: [DecentHolograms] Loading server plugin DecentHolograms v2.9.1
+[21:43:29] [Server thread/INFO]: [Vault] Loading server plugin Vault v2.12.0
+[21:43:29] [Server thread/INFO]: [MyCommand] Loading server plugin MyCommand v5.7.4
+[21:43:29] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.3.14+7149-8bea01b
+[21:43:29] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@5ceac334]
+[21:43:29] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.21.2-dev+5-4ab3bbc
+[21:43:29] [Server thread/INFO]: [RealScoreboard] Loading server plugin RealScoreboard v1.5.6
+[21:43:29] [Server thread/INFO]: [EssentialsWarpGUI] Loading server plugin EssentialsWarpGUI v3.1
+[21:43:29] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.13+82fdc65
+[21:43:29] [Server thread/INFO]: [Citizens] Loading server plugin Citizens v2.0.37-SNAPSHOT (build 3760)
+[21:43:29] [Server thread/INFO]: [BentoBox] Loading server plugin BentoBox v3.5.0
+[21:43:29] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.21.2-dev+5-4ab3bbc
+[21:43:29] [Server thread/INFO]: [DeluxeMenus] Loading server plugin DeluxeMenus v1.14.1-Release
+[21:43:29] [Server thread/WARN]: [DeluxeMenus] Could not setup a NMS hook for your server version! The following Item options will not work: nbt_int, nbt_ints, nbt_string and nbt_strings.
+[21:43:29] [Server thread/INFO]: [DeathMessages] Loading server plugin DeathMessages v1.4.20
+[21:43:30] [Server thread/INFO]: [EconomyShopGUI] Loading server plugin EconomyShopGUI v6.13.2
+[21:43:30] [Server thread/INFO]: [TAB] Loading server plugin TAB v5.2.2
+[21:43:30] [Server thread/INFO]: [ItemJoin] Loading server plugin ItemJoin v6.1.3-RELEASE-b1085
+[21:43:30] [Server thread/INFO]: [BetterRTP] Loading server plugin BetterRTP v3.6.13
+[21:43:30] [Server thread/INFO]: [EssentialsSpawn] Loading server plugin EssentialsSpawn v2.21.2-dev+5-4ab3bbc
+[21:43:30] [Server thread/INFO]: [GadgetsMenu] Loading server plugin GadgetsMenu v4.18.0
+[21:43:30] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[21:43:30] [Server thread/INFO]: [VoidGen] Enabling VoidGen v2.2.1
+[21:43:30] [Server thread/INFO]: [VoidGen] Using VoidChunkGen: VERSION_UNKNOWN
+[21:43:30] [Server thread/INFO]: [ViaRewind] Enabling ViaRewind v4.0.8
+[21:43:30] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.8
+[21:43:30] [Server thread/INFO]:         __    
+[21:43:30] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.8
+[21:43:30] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[21:43:30] [Server thread/INFO]: 
+[21:43:30] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[21:43:31] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[21:43:31] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[21:43:31] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1160ms)
+[21:43:31] [Server thread/INFO]: [Vault] Enabling Vault v2.12.0
+[21:43:31] [Server thread/INFO]: [Vault] Enabled Version 2.12.0
+[21:43:31] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[21:43:31] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.14+7149-8bea01b
+[21:43:31] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[21:43:31] [Server thread/INFO]: WEPIF: Vault detected! Using Vault for permissions
+[21:43:31] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21_4.PaperweightAdapter as the Bukkit adapter
+[21:43:32] [Server thread/INFO]: [BentoBox] Enabling BentoBox v3.5.0
+[21:43:32] [Server thread/INFO]: [BentoBox] Loading Settings from config.yml...
+[21:43:32] [Server thread/INFO]: [BentoBox] Saving default panels...
+[21:43:33] [Server thread/INFO]: [BentoBox] Loading addons...
+[21:43:33] [Server thread/INFO]: [BentoBox-SkyGrid] Loading server plugin BentoBox-SkyGrid v2.2.1
+[21:43:33] [Server thread/INFO]: [BentoBox] [SkyGrid] Loaded 284 block types for SkyGrid over world
+[21:43:33] [Server thread/INFO]: [BentoBox] [SkyGrid] Loaded 42 block types for SkyGrid nether
+[21:43:33] [Server thread/INFO]: [BentoBox] [SkyGrid] Loaded 10 block types for SkyGrid end world
+[21:43:33] [Server thread/INFO]: [BentoBox] [SkyGrid] Loaded 339 chest items for world
+[21:43:33] [Server thread/INFO]: [BentoBox] [SkyGrid] Loaded 70 chest items for nether world
+[21:43:33] [Server thread/INFO]: [BentoBox] [SkyGrid] Loaded 41 chest items for end world
+[21:43:33] [Server thread/INFO]: [BentoBox] Loaded 1 addons.
+[21:43:33] [Server thread/INFO]: [ItemJoin] Enabling ItemJoin v6.1.3-RELEASE-b1085
+[21:43:33] [Server thread/INFO]: Preparing level "skygrid_world"
+[21:43:33] [Server thread/INFO]: [VoidGen] Generator settings have not been set. Using default values:
+[21:43:33] [Server thread/INFO]: [VoidGen] {"caves":false,"decoration":false,"mobs":false,"structures":false,"noise":false,"surface":false,"bedrock":false}
+[21:43:34] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[21:43:34] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:34] [Server thread/INFO]: Time elapsed: 203 ms
+[21:43:34] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[21:43:34] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:34] [Server thread/INFO]: Time elapsed: 125 ms
+[21:43:34] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[21:43:34] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:34] [Server thread/INFO]: Time elapsed: 318 ms
+[21:43:34] [Server thread/INFO]: [VoidTeleport] Enabling VoidTeleport v2.4.5
+[21:43:34] [Server thread/INFO]: 
+
+                ===================================================
+                                    VoidTeleport
+                ===================================================
+
+                              Current version: 2.4.5
+                        You are running the latest version!
+
+                ===================================================
+
+[21:43:34] [Server thread/INFO]: [VoidTeleport] Developed by EndlessGames.
+[21:43:34] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.11.6
+[21:43:35] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[21:43:35] [Server thread/INFO]: [Images] Enabling Images v2.5.5
+[21:43:35] [Server thread/INFO]: [Images] PaperMC server detected. Adjustments will be made to accommodate...
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Enabling AdvancedAchievements v9.3
+[21:43:35] [Server thread/INFO]: Bukkit version: 1.21.4-R0.1-SNAPSHOT
+[21:43:35] [Server thread/INFO]: Parsed server version: 121
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Backing up and loading configuration files...
+[21:43:35] [Server thread/WARN]: [AdvancedAchievements] Overriding configuration: disabling PetMasterGive and PetMasterReceive categories.
+[21:43:35] [Server thread/WARN]: [AdvancedAchievements] Ensure you have placed Pet Master in your plugins folder or add PetMasterGive and PetMasterReceive to the DisabledCategories list in config.yml.
+[21:43:35] [Server thread/WARN]: [AdvancedAchievements] Overriding configuration: disabling JobsReborn category.
+[21:43:35] [Server thread/WARN]: [AdvancedAchievements] Ensure you have placed JobsReborn in your plugins folder or add JobsReborn to the DisabledCategories list in config.yml.
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Loaded 61 achievements in 51 categories.
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] 4 disabled categories: [JobsReborn, AdvancementsCompleted, PetMasterGive, PetMasterReceive]
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Registering event listeners...
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Initialising h2 database...
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Setting up command executor and custom tab completers...
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Launching scheduled tasks...
+[21:43:35] [Server thread/INFO]: [AdvancedAchievements] Registering permissions...
+[21:43:35] [Server thread/WARN]: [org.bukkit.craftbukkit.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
+[21:43:40] [Server thread/WARN]: [AdvancedAchievements] gui.yml (AchievementNotStarted.Item.Item) is missing. Please check your configuration.
+[21:43:40] [Server thread/WARN]: [AdvancedAchievements] gui.yml (AchievementStarted.Item.Item) is missing. Please check your configuration.
+[21:43:40] [Server thread/WARN]: [AdvancedAchievements] gui.yml (AchievementReceived.Item.Item) is missing. Please check your configuration.
+[21:43:40] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: aach [9.3]
+[21:43:40] [Server thread/INFO]: [AdvancedAchievements] Plugin has finished loading and is ready to run! Took 5474ms.
+[21:43:40] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.5.0-SNAPSHOT
+[21:43:40] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.21.4 (769)
+[21:43:40] [Server thread/INFO]: [ServerListPlus] Enabling ServerListPlus v3.5.0
+[21:43:40] [Server thread/INFO]: [ServerListPlus] [Core] Reloading configuration...
+[21:43:40] [Server thread/INFO]: [ServerListPlus] [Core] Loaded configuration: ServerStatusConf
+[21:43:40] [Server thread/WARN]: [ServerListPlus] [Core] Unknown configuration property: Stats @ PluginConf
+[21:43:40] [Server thread/WARN]: [ServerListPlus] [Core] Unknown configuration property: Samples @ PluginConf
+[21:43:40] [Server thread/INFO]: [ServerListPlus] [Core] Loaded configuration: PluginConf
+[21:43:40] [Server thread/WARN]: [ServerListPlus] [Core] Could not load all configurations from the configuration file. Please make sure the syntax is correct. Type '/slp save' if you want to add the missing parts.
+[21:43:40] [Server thread/INFO]: [ServerListPlus] [Core] Reloading saved player identities...
+[21:43:40] [Server thread/INFO]: [ServerListPlus] Successfully loaded!
+[21:43:40] [Server thread/INFO]: [ServerListPlus] ServerListPlus v3.5.0 enabled.
+[21:43:40] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.4.3-SNAPSHOT
+[21:43:40] [Server thread/INFO]: [DecentHolograms] Enabling DecentHolograms v2.9.1
+[21:43:40] [Server thread/INFO]: [DecentHolograms] Initialized NMS adapter for v1_21_R3 (1.21.4).
+[21:43:40] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: 1.21.4! Trying to find NMS support
+[21:43:40] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_21_R3' loaded!
+[21:43:40] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'DecentHolograms' to create a bStats instance!
+[21:43:40] [Server thread/INFO]: [MyCommand] Enabling MyCommand v5.7.4
+[21:43:40] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-* MyCommand v.5.7.4*-=-=-=-=-=-=-=-=-=-*
+[21:43:40] [Server thread/INFO]: | Hooked on Vault 2.12.0
+[21:43:40] [Server thread/INFO]: | Command file(s) found : 1
+[21:43:40] [Server thread/INFO]: | Config : Ready.
+[21:43:40] [Server thread/INFO]: | ProtocolLib not found.
+[21:43:40] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: mycommand [1.0.0]
+[21:43:40] [Server thread/INFO]: | Placeholder_API : Hooked, Ok.
+[21:43:40] [Server thread/INFO]: | Custom commands loaded : 1
+[21:43:40] [Server thread/INFO]: | New update available : MyCommand v5.7.5
+[21:43:40] [Server thread/INFO]: |          by emmerrei a.k.a. ivanfromitaly.           
+[21:43:40] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-*   Done!   *-=-=-=-=-=-=-=-=-=-=-*
+[21:43:40] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2-dev+5-4ab3bbc
+[21:43:41] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[21:43:41] [Server thread/WARN]: [Essentials] Version mismatch! Please update EssentialsWarpGUI to the same version.
+[21:43:41] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[21:43:41] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[21:43:41] [Server thread/INFO]: [Essentials] Loaded 36926 items from items.json.
+[21:43:41] [Server thread/INFO]: [Essentials] Using locale en_US
+[21:43:41] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[21:43:41] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[21:43:41] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[21:43:41] [Server thread/INFO]: [RealScoreboard] Enabling RealScoreboard v1.5.6
+[21:43:41] [Server thread/INFO]: [RealScoreboard]    ____            _ ____                     _                         _
+[21:43:41] [Server thread/INFO]: [RealScoreboard]   |  _ \ ___  __ _| / ___|  ___ ___  _ __ ___| |__   ___   __ _ _ __ __| |
+[21:43:41] [Server thread/INFO]: [RealScoreboard]   | |_) / _ \/ _` | \___ \ / __/ _ \| '__/ _ \ '_ \ / _ \ / _` | '__/ _` |
+[21:43:41] [Server thread/INFO]: [RealScoreboard]   |  _ <  __/ (_| | |___) | (_| (_) | | |  __/ |_) | (_) | (_| | | | (_| |
+[21:43:41] [Server thread/INFO]: [RealScoreboard]   |_| \_\___|\__,_|_|____/ \___\___/|_|  \___|_.__/ \___/ \__,_|_|  \__,_|
+[21:43:41] [Server thread/INFO]: [RealScoreboard]   Made by: JoseGamer_PT 		                      Version: 1.5.6
+[21:43:41] [Server thread/INFO]: [RealScoreboard] 
+[21:43:41] [Server thread/INFO]: [RealScoreboard] Loaded 2 conditions.
+[21:43:41] [Server thread/INFO]: [RealScoreboard] Loaded 2 scoreboards.
+[21:43:41] [Server thread/INFO]: [RealScoreboard] Server version: 1.21.4-R0.1-SNAPSHOT
+[21:43:41] [Server thread/INFO]: [RealScoreboard] Finished loading in 0.143 seconds.
+[21:43:41] [Server thread/INFO]: [RealScoreboard] <------------------ RealScoreboard v1.5.6 ------------------>
+[21:43:41] [Server thread/INFO]: [EssentialsWarpGUI] Enabling EssentialsWarpGUI v3.1
+[21:43:41] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.13+82fdc65
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world) TNT ignition is PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world) Lighters are PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world) Lava fire is PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world) Fire spread is UNRESTRICTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid_world'
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_nether) TNT ignition is PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_nether) Lighters are PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_nether) Lava fire is PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_nether) Fire spread is UNRESTRICTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid_world_nether'
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_the_end) TNT ignition is PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_the_end) Lighters are PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_the_end) Lava fire is PERMITTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] (skygrid_world_the_end) Fire spread is UNRESTRICTED.
+[21:43:41] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid_world_the_end'
+[21:43:41] [Server thread/INFO]: [WorldGuard] Loading region data...
+[21:43:41] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.37-SNAPSHOT (build 3760)
+[21:43:41] [Server thread/INFO]: [Citizens] Using mojmapped server, avoiding server package checks
+[21:43:42] [Server thread/INFO]: [Citizens] Loaded 0 templates.
+[21:43:42] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: citizensplaceholder [1.0.0]
+[21:43:42] [Server thread/INFO]: [Citizens] Loaded economy handling via Vault.
+[21:43:42] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.21.2-dev+5-4ab3bbc
+[21:43:42] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
+[21:43:42] [Server thread/INFO]: [DeluxeMenus] Enabling DeluxeMenus v1.14.1-Release
+[21:43:42] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into PlaceholderAPI!
+[21:43:42] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into Vault!
+[21:43:42] [Server thread/WARN]: [DeluxeMenus] Material for item: grass in menu: basics_menu is not valid!
+Skipping item: grass
+[21:43:42] [Server thread/WARN]: [DeluxeMenus] Option 'hide_attributes' of item 'Overworld' in menu 'advanced_menu' is deprecated and will be removed in the future. Replace it with item_flags: [HIDE_ATTRIBUTES].
+[21:43:42] [Server thread/WARN]: [DeluxeMenus] Option 'hide_attributes' of item 'Nether' in menu 'advanced_menu' is deprecated and will be removed in the future. Replace it with item_flags: [HIDE_ATTRIBUTES].
+[21:43:42] [Server thread/WARN]: [DeluxeMenus] Option 'hide_attributes' of item 'End' in menu 'advanced_menu' is deprecated and will be removed in the future. Replace it with item_flags: [HIDE_ATTRIBUTES].
+[21:43:42] [Server thread/INFO]: [DeluxeMenus] 3 GUI menus loaded!
+[21:43:42] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: deluxemenus [1.14.1-Release]
+[21:43:42] [Server thread/INFO]: [DeluxeMenus] You are running the latest version of DeluxeMenus!
+[21:43:42] [Server thread/INFO]: [DeathMessages] Enabling DeathMessages v1.4.20
+[21:43:42] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: deathmessages [1.4.20]
+[21:43:42] [Server thread/INFO]: [DeathMessages] PlaceholderAPI Hook Enabled!
+[21:43:42] [Server thread/INFO]: [DeathMessages] WorldGuard Hook Enabled!
+[21:43:42] [Server thread/INFO]: [DeathMessages] bStats Hook Enabled!
+[21:43:42] [Server thread/INFO]: DeathMessages 1.4.20 successfully loaded!
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] Enabling EconomyShopGUI v6.13.2
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using lang-en.yml as language file.
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 section configs from /sections/
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 shop configs from /shops/
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating Shop settings...
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Successfully hooked into Vault and using EssentialsX Economy as economy provider
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 1 economy provider(s) for all 14 shop sections.
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using minecraft version 1.21.4...
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Spawner provider set to DEFAULT in config
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using plugin default spawners...
+[21:43:42] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: esgui [1.1.0]
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Debug mode is enabled.
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Loading all items...
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [DEBUG]: Found incompatible component tag for current minecraft version: Did you mean 'repair_cost' instead of 'RepairCost'?
+Please change the value manually to get rid of this message
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Item path in config.yml: sold-items-ignored-NBTtags
+[21:43:42] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Initialized - Took 255ms to complete
+[21:43:42] [Server thread/INFO]: [TAB] Enabling TAB v5.2.2
+[21:43:42] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: There is an update available for EconomyShopGUI, you are running v6.13.2 but found v6.14.4.
+[21:43:42] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: Download at: https://www.spigotmc.org/resources/economyshopgui.69927/
+[21:43:42] [Server thread/INFO]: [TAB] [WARN] [config.yml] scoreboard-teams: Missing configuration section "scoreboard-teams.can-see-friendly-invisibles" of type Boolean, using default value false.
+[21:43:42] [Server thread/INFO]: [TAB] [WARN] [groups.yml] Unknown property "customtagname" defined for group "_DEFAULT_". Valid properties: [tagprefix, tagsuffix, tabprefix, customtabname, tabsuffix, header, footer]
+[21:43:42] [Server thread/INFO]: [TAB] [WARN] [users.yml] Unknown property "abovename" defined for user "_NEZNAMY_". Valid properties: [tagprefix, tagsuffix, tabprefix, customtabname, tabsuffix, header, footer]
+[21:43:42] [Server thread/INFO]: [TAB] [WARN] [users.yml] Unknown property "belowname" defined for user "_NEZNAMY_". Valid properties: [tagprefix, tagsuffix, tabprefix, customtabname, tabsuffix, header, footer]
+[21:43:42] [Server thread/INFO]: [TAB] [WARN] Found a total of 4 issues.
+[21:43:42] [Server thread/INFO]: [TAB] Enabled in 102ms
+[21:43:42] [Server thread/INFO]: [BetterRTP] Enabling BetterRTP v3.6.13
+[21:43:42] [Server thread/INFO]: [BetterRTP] Cooldown = 60
+[21:43:42] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: betterrtp [3.6.13]
+[21:43:42] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn v2.21.2-dev+5-4ab3bbc
+[21:43:42] [Server thread/INFO]: [EssentialsSpawn] Starting Metrics. Opt-out using the global bStats config.
+[21:43:42] [Server thread/INFO]: [GadgetsMenu] Enabling GadgetsMenu v4.18.0
+[21:43:42] [Server thread/INFO]: [GadgetsMenu] ------------------------------------------------------
+[21:43:42] [Server thread/INFO]: [GadgetsMenu]        GadgetsMenu [Free] 4.18.0 is loading...
+[21:43:42] [Server thread/INFO]: [GadgetsMenu]       [server: 1.21.4-232-12d8fe0 (MC: 1.21.4)]
+[21:43:42] [Server thread/INFO]: [GadgetsMenu]                  Running Java 21.0.5
+[21:43:42] [Server thread/INFO]: [GadgetsMenu]                Plugin by Yap Zhen Yie.
+[21:43:42] [Server thread/INFO]: [GadgetsMenu]              Date Modified: 15 June 2025
+[21:43:42] [Server thread/INFO]: [GadgetsMenu]                            
+[21:43:42] [Server thread/INFO]: [GadgetsMenu]              Initializing module v1_21_R3
+[21:43:42] [Server thread/INFO]: [GadgetsMenu] ------------------------------------------------------
+[21:43:43] [Server thread/INFO]: [GadgetsMenu] [Economy Storage] Successfully registered economy storage: default (GadgetsMenu)
+[21:43:43] [Server thread/INFO]: [GadgetsMenu] [Economy Storage] Successfully set default as the active economy storage.
+[21:43:43] [Server thread/INFO]: [GadgetsMenu] Initialized Sound Effects. (took 31ms)
+[21:43:43] [Server thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21:43:43] [Server thread/INFO]: [GadgetsMenu] Connecting to SQLite database...
+[21:43:43] [Server thread/INFO]: [GadgetsMenu] Successfully connected to SQLite database!
+[21:43:43] [Server thread/INFO]: [GadgetsMenu] Enabled Mystery Vault individual hologram.
+[21:43:43] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: gadgetsmenu [1.0.3]
+[21:43:43] [Server thread/INFO]: [GadgetsMenu] [Placeholder] PlaceholderAPI hooked.
+[21:43:43] [Server thread/INFO]: [spark] Starting background profiler...
+[21:43:43] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[21:43:43] [Server thread/INFO]: Done preparing level "skygrid_world" (10.243s)
+[21:43:43] [Server thread/INFO]: Running delayed init tasks
+[21:43:43] [Server thread/INFO]: [BentoBox] Hooking with Vault...
+[21:43:43] [Craft Scheduler Thread - 8 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[21:43:43] [Craft Scheduler Thread - 9 - DecentHolograms/INFO]: [DecentHolograms] Loading holograms... 
+[21:43:43] [Server thread/INFO]: [BentoBox] Hooking with PlaceholderAPI...
+[21:43:43] [Craft Scheduler Thread - 11 - Essentials/INFO]: [Essentials] Fetching version information...
+[21:43:43] [Craft Scheduler Thread - 1 - ItemJoin/INFO]: [ItemJoin] Hooked into { WorldGuard, PlaceholderAPI, Citizens, Vault }
+[21:43:43] [Craft Scheduler Thread - 12 - GadgetsMenu/INFO]: [GadgetsMenu] Checking for updates...
+[21:43:43] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: bentobox [3.5.0]
+[21:43:43] [Server thread/INFO]: [BentoBox] Enabling game mode addons...
+[21:43:43] [Server thread/INFO]: [BentoBox] Enabling SkyGrid (2.2.1)...
+[21:43:43] [Server thread/INFO]: [BentoBox] Creating SkyGrid world ...
+[21:43:43] [Craft Scheduler Thread - 9 - DecentHolograms/WARN]: [DecentHolograms] Cannot retrieve World from value skygrid_overworld_nether! It's neither a valid name nor UUID.
+[21:43:43] [Craft Scheduler Thread - 9 - DecentHolograms/WARN]: [DecentHolograms] Cannot retrieve World from value skygrid_overworld! It's neither a valid name nor UUID.
+[21:43:43] [Craft Scheduler Thread - 9 - DecentHolograms/INFO]: [DecentHolograms] Loaded 5 holograms!
+[21:43:43] [Craft Scheduler Thread - 8 - RealScoreboard/INFO]: [RealScoreboard] The plugin is updated to the latest version.
+[21:43:43] [Craft Scheduler Thread - 10 - DecentHolograms/INFO]: 
+A newer version of DecentHolograms is available. Download it from: 
+- https://www.spigotmc.org/resources/96927/
+- https://modrinth.com/plugin/decentholograms
+[21:43:43] [Server thread/INFO]: Preparing start region for dimension minecraft:skygrid-world
+[21:43:43] [Craft Scheduler Thread - 12 - GadgetsMenu/INFO]: [GadgetsMenu] You have an old version of the plugin. You are using 4.18.0, available version 4.19.0.
+[21:43:44] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:44] [Server thread/INFO]: Time elapsed: 280 ms
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world) TNT ignition is PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world) Lighters are PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world) Lava fire is PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world) Fire spread is UNRESTRICTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid-world'
+[21:43:44] [Server thread/INFO]: [BentoBox] [SkyGrid] Creating SkyGrid's Nether...
+[21:43:44] [Server thread/INFO]: Preparing start region for dimension minecraft:skygrid-world_nether
+[21:43:44] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:44] [Server thread/INFO]: Time elapsed: 191 ms
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether) TNT ignition is PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether) Lighters are PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether) Lava fire is PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether) Fire spread is UNRESTRICTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid-world_nether'
+[21:43:44] [Server thread/INFO]: [BentoBox] [SkyGrid] Creating SkyGrid's End World...
+[21:43:44] [Server thread/INFO]: Preparing start region for dimension minecraft:skygrid-world_the_end
+[21:43:44] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:44] [Server thread/INFO]: Time elapsed: 264 ms
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end) TNT ignition is PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end) Lighters are PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end) Lava fire is PERMITTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end) Fire spread is UNRESTRICTED.
+[21:43:44] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid-world_the_end'
+[21:43:44] [Server thread/ERROR]: No key layers in MapLike[{}]
+[21:43:44] [Server thread/INFO]: Preparing start region for dimension minecraft:skygrid-world/bentobox
+[21:43:44] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:50] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:51] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:51] [Server thread/INFO]: Preparing spawn area: 18%
+[21:43:52] [Server thread/INFO]: Preparing spawn area: 63%
+[21:43:52] [Server thread/INFO]: Time elapsed: 7538 ms
+[21:43:52] [Server thread/INFO]: [WorldGuard] (skygrid-world/bentobox) TNT ignition is PERMITTED.
+[21:43:52] [Server thread/INFO]: [WorldGuard] (skygrid-world/bentobox) Lighters are PERMITTED.
+[21:43:52] [Server thread/INFO]: [WorldGuard] (skygrid-world/bentobox) Lava fire is PERMITTED.
+[21:43:52] [Server thread/INFO]: [WorldGuard] (skygrid-world/bentobox) Fire spread is UNRESTRICTED.
+[21:43:52] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid-world/bentobox'
+[21:43:52] [Server thread/ERROR]: No key layers in MapLike[{}]
+[21:43:52] [Server thread/INFO]: Preparing start region for dimension minecraft:skygrid-world_nether/bentobox
+[21:43:52] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:52] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:53] [Server thread/INFO]: Preparing spawn area: 12%
+[21:43:53] [Server thread/INFO]: Preparing spawn area: 44%
+[21:43:54] [Server thread/INFO]: Time elapsed: 1934 ms
+[21:43:54] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether/bentobox) TNT ignition is PERMITTED.
+[21:43:54] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether/bentobox) Lighters are PERMITTED.
+[21:43:54] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether/bentobox) Lava fire is PERMITTED.
+[21:43:54] [Server thread/INFO]: [WorldGuard] (skygrid-world_nether/bentobox) Fire spread is UNRESTRICTED.
+[21:43:54] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid-world_nether/bentobox'
+[21:43:54] [Server thread/ERROR]: No key layers in MapLike[{}]
+[21:43:54] [Server thread/INFO]: Preparing start region for dimension minecraft:skygrid-world_the_end/bentobox
+[21:43:54] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:54] [Server thread/INFO]: Preparing spawn area: 0%
+[21:43:55] [Server thread/INFO]: Preparing spawn area: 32%
+[21:43:55] [Server thread/INFO]: Time elapsed: 1328 ms
+[21:43:55] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end/bentobox) TNT ignition is PERMITTED.
+[21:43:55] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end/bentobox) Lighters are PERMITTED.
+[21:43:55] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end/bentobox) Lava fire is PERMITTED.
+[21:43:55] [Server thread/INFO]: [WorldGuard] (skygrid-world_the_end/bentobox) Fire spread is UNRESTRICTED.
+[21:43:55] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'skygrid-world_the_end/bentobox'
+[21:43:56] [Server thread/INFO]: [BentoBox] Enabling other addons...
+[21:43:56] [Server thread/INFO]: [BentoBox] Addons successfully enabled.
+[21:43:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skygrid [2.2.1]
+[21:43:56] [Server thread/INFO]: [BentoBox] Loading islands from database...
+[21:43:56] [Server thread/INFO]: 
+  ____             _        ____
+ |  _ \           | |      |  _ \             by tastybento and Poslovitch
+ | |_) | ___ _ __ | |_ ___ | |_) | _____  __  2017 - 2023
+ |  _ < / _ \ '_ \| __/ _ \|  _ < / _ \ \/ /
+ | |_) |  __/ | | | || (_) | |_) | (_) >  <   v3.5.0
+ |____/ \___|_| |_|\__\___/|____/ \___/_/\_\  Loaded in 13319ms.
+
+[21:43:56] [Server thread/INFO]: [ItemJoin] 1/1 Custom item(s) loaded!
+[21:43:56] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v2.12.0)!
+[21:43:56] [Server thread/INFO]: [Citizens] Loaded 2 NPCs.
+[21:43:56] [Server thread/INFO]: [ViaVersion] You are running a development version of the plugin, please report any bugs to GitHub.
+[21:43:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.6.1]
+[21:43:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: localtime [1.2]
+[21:43:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.2]
+[21:43:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: servertime [1.0]
+[21:43:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: vault [1.7.0]
+[21:43:56] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.1]
+[21:43:56] [Server thread/INFO]: 6 placeholder hook(s) registered! 5 placeholder hook(s) have an update available.
+[21:43:56] [Server thread/INFO]: [BentoBox] Added world SkyGrid (NORMAL)
+[21:43:56] [Server thread/INFO]: Done (35.528s)! For help, type "help"
+[21:43:56] [Craft Scheduler Thread - 12 - ItemJoin/INFO]: [ItemJoin] Checking for updates...
+[21:43:56] [Craft Scheduler Thread - 9 - BentoBox/INFO]: [BentoBox] Loaded Blueprint Bundle 'default' for SkyGrid.
+[21:43:56] [Craft Scheduler Thread - 9 - BentoBox/INFO]: [BentoBox] Loaded blueprint 'bedrock' for SkyGrid
+[21:43:56] [Server thread/INFO]: [BentoBox] All blueprints loaded.
+[21:43:56] [Craft Scheduler Thread - 5 - BentoBox/INFO]: [BentoBox] Downloading data from GitHub...
+[21:43:56] [Craft Scheduler Thread - 5 - BentoBox/INFO]: [BentoBox] Updating the Catalog...
+[21:43:56] [Craft Scheduler Thread - 19 - Images/INFO]: [Images] Loaded 2 images...
+[21:43:56] [Craft Scheduler Thread - 12 - ItemJoin/INFO]: [ItemJoin] Your current version: v6.1.3-RELEASE
+[21:43:56] [Craft Scheduler Thread - 12 - ItemJoin/INFO]: [ItemJoin] A new version is available: v6.1.4-RELEASE
+[21:43:56] [Craft Scheduler Thread - 12 - ItemJoin/INFO]: [ItemJoin] Get it from: https://github.com/RockinChaos/itemjoin/releases/latest
+[21:43:56] [Craft Scheduler Thread - 12 - ItemJoin/INFO]: [ItemJoin] If you wish to auto update, please type /ItemJoin Upgrade
+[21:43:56] [Craft Scheduler Thread - 11 - Essentials/WARN]: [Essentials] You're 44 EssentialsX dev build(s) out of date!
+[21:43:56] [Craft Scheduler Thread - 11 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html
+[21:43:58] [Craft Scheduler Thread - 5 - BentoBox/INFO]: [BentoBox] Updating Contributors information...
+[21:43:58] [Craft Scheduler Thread - 5 - BentoBox/INFO]: [BentoBox] Gathering contribution data for: BentoBoxWorld/BentoBox, BentoBoxWorld/SkyGrid
+[21:44:00] [Craft Scheduler Thread - 5 - BentoBox/INFO]: [BentoBox] Successfully downloaded data from GitHub.
+[21:44:04] [Server thread/INFO]: [MyCommand] found an update for MyCommand. Type /mycommand for more infos.
+[21:44:33] [User Authenticator #0/INFO]: UUID of player MerKaiRain is 21c1ffe5-208b-477b-b070-5ff94182d48d
+[21:44:34] [Server thread/INFO]: MerKaiRain[/142.90.195.4:60667] logged in with entity id 68 at ([skygrid_world]-3.5, 127.0, -56.5)
+[21:44:34] [Craft Scheduler Thread - 17 - RealScoreboard/INFO]: [RealScoreboard] Using 1.17+ ping method.
+[21:44:34] [Server thread/INFO]: MerKaiRain Joined SkyGrid!
+[21:44:34] [Server thread/INFO]: [ItemJoin] The player <player> could not be found!
+[21:44:43] [Server thread/INFO]: MerKaiRain issued server command: /warp skyverse
+[21:44:45] [Server thread/INFO]: MerKaiRain issued server command: /skygrid
+[21:44:53] [Server thread/INFO]: MerKaiRain issued server command: /spawn
+[21:45:18] [Server thread/INFO]: Made MerKaiRain a server operator
+[21:45:50] [Server thread/INFO]: MerKaiRain issued server command: /skygrid:sga purge help
+[21:46:07] [Server thread/INFO]: MerKaiRain issued server command: /skygrid:sga purge protect
+[21:46:13] [Server thread/INFO]: MerKaiRain issued server command: /skygrid
+[21:46:16] [Server thread/INFO]: MerKaiRain issued server command: /skygrid:sga purge protect
+[21:46:19] [Server thread/INFO]: MerKaiRain issued server command: /skygrid:sga purge protect
+[21:46:24] [Server thread/INFO]: MerKaiRain issued server command: /skygrid purge
+[21:46:37] [Server thread/INFO]: MerKaiRain issued server command: /skygrid purge 0
+[21:46:49] [Server thread/INFO]: MerKaiRain issued server command: /skygrid purge 1
+[21:46:58] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin purge 0
+[21:47:00] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /list 
+[21:47:00] [Server thread/INFO]: There are 1 out of maximum 2,025 players online.
+[21:47:00] [Server thread/INFO]: default: [Explorer] MerKaiRain
+[21:47:00] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin purge 1
+[21:47:12] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin delete help
+[21:47:22] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin delete MerKaiRain
+[21:47:32] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin kick MerKaiRain
+[21:47:41] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin kick Chesvin1
+[21:47:44] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin delete MerKaiRain
+[21:47:52] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin delete Chesvin1
+[21:47:54] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin delete Chesvin1
+[21:47:54] [Server thread/WARN]: [BentoBox] Spawn exists but its location is null!
+[21:48:01] [Server thread/INFO]: MerKaiRain issued server command: /spawn
+[21:48:04] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin delete MerKaiRain
+[21:48:11] [Server thread/INFO]: MerKaiRain issued server command: /sgadmin kick MerKaiRain
+[21:48:18] [Server thread/INFO]: MerKaiRain lost connection: Disconnected
+[21:48:18] [Server thread/INFO]: MerKaiRain Left SkyGrid!
+[21:48:23] [Server thread/INFO]: Saving the game (this may take a moment!)
+[21:48:23] [Server thread/INFO]: Saved the game
+[21:48:23] [Server thread/INFO]: Stopping the server
+[21:48:23] [Server thread/INFO]: Stopping server
+[21:48:23] [Server thread/INFO]: [BentoBox-SkyGrid] Disabling BentoBox-SkyGrid v2.2.1
+[21:48:24] [Server thread/INFO]: [GadgetsMenu] Disabling GadgetsMenu v4.18.0
+[21:48:24] [Server thread/INFO]: [GadgetsMenu] SQLite database connection has been closed.
+[21:48:24] [Server thread/INFO]: [EssentialsSpawn] Disabling EssentialsSpawn v2.21.2-dev+5-4ab3bbc
+[21:48:24] [Server thread/INFO]: [ItemJoin] Disabling ItemJoin v6.1.3-RELEASE-b1085
+[21:48:24] [Server thread/INFO]: [TAB] Disabling TAB v5.2.2
+[21:48:24] [Server thread/INFO]: [TAB] Disabled in 0ms
+[21:48:24] [Server thread/INFO]: [EconomyShopGUI] Disabling EconomyShopGUI v6.13.2
+[21:48:24] [Server thread/INFO]: [DeathMessages] Disabling DeathMessages v1.4.20
+[21:48:24] [Server thread/INFO]: [DeluxeMenus] Disabling DeluxeMenus v1.14.1-Release
+[21:48:24] [Server thread/INFO]: [EssentialsChat] Disabling EssentialsChat v2.21.2-dev+5-4ab3bbc
+[21:48:24] [Server thread/INFO]: [BentoBox] Disabling BentoBox v3.5.0
+[21:48:24] [Server thread/INFO]: [BentoBox] Disabling addons...
+[21:48:24] [Server thread/INFO]: [BentoBox] Addons successfully disabled.
+[21:48:24] [Server thread/INFO]: [BentoBox] Removing temporary seed worlds...
+[21:48:24] [Server thread/INFO]: [BentoBox] Removing SkyGrid
+[21:48:24] [Server thread/INFO]: [BentoBox] Removing skygrid-world/bentobox
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid-world/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid-world/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid-world/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid-world/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid-world_nether/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid-world_nether/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid-world_nether/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid-world_nether/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid-world_the_end/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid-world_the_end/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid-world_the_end/bentobox'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid-world_the_end/bentobox'
+[21:48:24] [Server thread/INFO]: [BentoBox] Removed temporary seed worlds.
+[21:48:24] [Server thread/INFO]: [BentoBox] Removing coops from islands...
+[21:48:24] [Server thread/INFO]: [BentoBox] Saving islands - this has to be done sync so it may take a while with a lot of islands...
+[21:48:24] [Server thread/INFO]: [BentoBox] Islands saved.
+[21:48:24] [Server thread/INFO]: [BentoBox] Closing database.
+[21:48:24] [Server thread/INFO]: [Citizens] Disabling Citizens v2.0.37-SNAPSHOT (build 3760)
+[21:48:24] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v7.0.13+82fdc65
+[21:48:24] [Server thread/INFO]: [WorldGuard] Shutting down executor and cancelling any pending tasks...
+[21:48:24] [Server thread/INFO]: [EssentialsWarpGUI] Disabling EssentialsWarpGUI v3.1
+[21:48:24] [Server thread/INFO]: [RealScoreboard] Disabling RealScoreboard v1.5.6
+[21:48:24] [Server thread/INFO]: [Essentials] Disabling Essentials v2.21.2-dev+5-4ab3bbc
+[21:48:24] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v7.3.14+7149-8bea01b
+[21:48:24] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[21:48:24] [Server thread/INFO]: [MyCommand] Disabling MyCommand v5.7.4
+[21:48:24] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-* MyCommand v.5.7.4*-=-=-=-=-=-=-=-=-=-*
+[21:48:24] [Server thread/INFO]: | Tasks : Stopped all tasks.
+[21:48:24] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-*    Bye!   *-=-=-=-=-=-=-=-=-=-=-*
+[21:48:24] [Server thread/INFO]: [Vault] Disabling Vault v2.12.0
+[21:48:24] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion vault
+[21:48:24] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin Vault was disabled.
+[21:48:24] [Server thread/INFO]: [DecentHolograms] Disabling DecentHolograms v2.9.1
+[21:48:24] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.8
+[21:48:24] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[21:48:24] [Server thread/INFO]: [LuckPerms] Closing storage...
+[21:48:24] [Server thread/INFO]: [LuckPerms] Goodbye!
+[21:48:24] [Server thread/INFO]: [ViaRewind] Disabling ViaRewind v4.0.8
+[21:48:24] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.4.3-SNAPSHOT
+[21:48:24] [Server thread/INFO]: [ServerListPlus] Disabling ServerListPlus v3.5.0
+[21:48:24] [Server thread/INFO]: [ServerListPlus] ServerListPlus v3.5.0 disabled.
+[21:48:24] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.5.0-SNAPSHOT
+[21:48:24] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[21:48:24] [Server thread/INFO]: [AdvancedAchievements] Disabling AdvancedAchievements v9.3
+[21:48:24] [Server thread/INFO]: [AdvancedAchievements] Remaining requests sent to the database, plugin successfully disabled.
+[21:48:24] [Server thread/INFO]: [Images] Disabling Images v2.5.5
+[21:48:24] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.11.6
+[21:48:24] [Server thread/INFO]: [VoidTeleport] Disabling VoidTeleport v2.4.5
+[21:48:24] [Server thread/INFO]: [VoidGen] Disabling VoidGen v2.2.1
+[21:48:24] [Server thread/INFO]: Saving players
+[21:48:24] [Server thread/INFO]: Saving worlds
+[21:48:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[skygrid_world]'/minecraft:overworld
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid_world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid_world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'skygrid_world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'skygrid_world' in 0.00s
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid_world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid_world'
+[21:48:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[skygrid_world_nether]'/minecraft:the_nether
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid_world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid_world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'skygrid_world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'skygrid_world_nether' in 0.00s
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid_world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid_world_nether'
+[21:48:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[skygrid_world_the_end]'/minecraft:the_end
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid_world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid_world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'skygrid_world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saved 5 block chunks, 10 entity chunks, 0 poi chunks in world 'skygrid_world_the_end' in 0.00s
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid_world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid_world_the_end'
+[21:48:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[skygrid-world]'/minecraft:skygrid-world
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid-world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid-world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'skygrid-world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'skygrid-world' in 0.00s
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid-world'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid-world'
+[21:48:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[skygrid-world_nether]'/minecraft:skygrid-world_nether
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid-world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid-world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'skygrid-world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 2 entity chunks, 0 poi chunks in world 'skygrid-world_nether' in 0.00s
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid-world_nether'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid-world_nether'
+[21:48:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[skygrid-world_the_end]'/minecraft:skygrid-world_the_end
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'skygrid-world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'skygrid-world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'skygrid-world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'skygrid-world_the_end' in 0.00s
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'skygrid-world_the_end'
+[21:48:24] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'skygrid-world_the_end'
+[21:48:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (skygrid_world): All chunks are saved
+[21:48:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[21:48:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[21:48:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (skygrid-world): All chunks are saved
+[21:48:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[21:48:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[21:48:24] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[21:48:24] [Server thread/INFO]: Waiting for I/O tasks to complete...
+[21:48:24] [Server thread/INFO]: All I/O tasks to complete
+[21:48:24] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[21:48:24] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

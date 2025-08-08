@@ -1,0 +1,62 @@
+#✦------------------------------------------------------✦
+#|                   Scoreboard Config                   |
+#✦------------------------------------------------------✦
+# RealScoreboard created by joserodpt and maintained by Neziw
+# Parameter explanation:
+# - Default: if the scoreboard is the default one, doesn't require a permission
+# - Default-World: the default world where the scoreboard appears
+# - Display-Name: used for GUI and other purposes.
+# - Refresh-Scoreboard: the main refresh delay for the whole scoreboard
+# - Refresh-Title: refresh delay only for the scoreboard title
+# - Title-Loop-Delay: loop delay for the title animation task
+# - Board-Loop-Delay: loop delay for the bards switching task (if the scoreboard has multiple boards)
+Version: 3
+Scoreboards:
+  default:
+    Default: true
+    Default-World: skygrid_world
+    Other-Worlds:
+    - ''
+    Display-Name: '&fDefault Board'
+    Permission: none
+    Refresh:
+      Scoreboard: 5
+      Title: 10
+      Title-Loop-Delay: -1
+      Board-Loop-Delay: -1
+    Boards:
+      Board1:
+        Title:
+        - '&#4498DB&l✦ &#4498DB&lA&#4292DF&lP&#3F8CE2&lE&#3D86E6&lX &#387AED&lS&#3673F1&lK&#336DF4&lY&#3167F8&lG&#2E61FB&lR&#2C5BFF&lI&#2C5BFF&lD &#2C5BFF&l✦'
+        Lines:
+        - '&#E0CCFF+&#E0CCFF-&#E0CCFF-&#E0CCFF-&#E0CCFF-&#DCC5FE-&#D7BFFC-&#D3B8FB-&#CEB2F9-&#CAABF8-&#C5A5F6-&#C19EF5-&#BC98F3-&#B891F2-&#B38AF0-&#AF84EF-&#AA7DED-&#A677EC-&#A170EA-&#9D6AE9-&#9863E7-&#9863E7-&#9863E7-&#9863E7-&#9863E7-&#9863E7+'
+        - '&#9863E7✿'
+        - '&#9863E7✿ &#4498DBW&#4498DBe&#3E89E4l&#387AEDc&#326AF6o&#2C5BFFm&#2C5BFFe %displayname%'
+        - '&#9863E7✿'
+        - '&#9863E7✿ &#E43A96D&#E43A96e&#EB377Ca&#F23361t&#F83047h&#FF2C2Cs&#FF2C2C: %statistic_deaths%'
+        - '&#9863E7✿ &#8DFDA2P&#8DFDA2i&#66FE67n&#3EFF2Cg&#3EFF2C: %ping%'
+        - '&#9863E7✿'
+        - '&#9863E7✿ &#4498DBs&#4498DBk&#4498DBy&#4498DBg&#4292DFr&#3F8CE2i&#3D86E6d&#3A80E9.&#387AEDa&#3673F1p&#336DF4e&#3167F8x&#2E61FBm&#2C5BFFc&#2C5BFF.&#2C5BFFc&#2C5BFFo'
+  Skygrid:
+    Default: true
+    Default-World: skygrid-world
+    Other-Worlds:
+    - ''
+    Display-Name: '&aSkygrid Board'
+    Permission: none
+    Refresh:
+      Scoreboard: 1
+      Title: 20
+      Title-Loop-Delay: -1
+    Title:
+    - '&#4498DB&l✦ &#4498DB&lA&#4292DF&lP&#3F8CE2&lE&#3D86E6&lX &#387AED&lS&#3673F1&lK&#336DF4&lY&#3167F8&lG&#2E61FB&lR&#2C5BFF&lI&#2C5BFF&lD &#2C5BFF&l✦'
+    Lines:
+        - '&#E0CCFF+&#E0CCFF-&#E0CCFF-&#E0CCFF-&#E0CCFF-&#DCC5FE-&#D7BFFC-&#D3B8FB-&#CEB2F9-&#CAABF8-&#C5A5F6-&#C19EF5-&#BC98F3-&#B891F2-&#B38AF0-&#AF84EF-&#AA7DED-&#A677EC-&#A170EA-&#9D6AE9-&#9863E7-&#9863E7-&#9863E7-&#9863E7-&#9863E7-&#9863E7+'
+        - '&#9863E7✿'
+        - '&#9863E7✿ &#0037EFI&#0037EFs&#0037EFl&#0A45ECa&#1353E9n&#1D61E6d &#317CE1N&#3A8ADEa&#4498DBm&#4498DBe&#4498DB: %skygrid_island_name%'
+        - '&#9863E7✿ &#0037EFI&#0037EFs&#0037EFl&#0A45ECa&#1353E9n&#1D61E6d &#317CE1O&#3A8ADEw&#4498DBn&#4498DBe&#4498DBr: %skygrid_island_owner%'
+        - '&#9863E7✿'
+        - '&#9863E7✿ &#E43A96D&#E43A96e&#EB377Ca&#F23361t&#F83047h&#FF2C2Cs&#FF2C2C: %statistic_deaths%'
+        - '&#9863E7✿ &#8DFDA2P&#8DFDA2i&#66FE67n&#3EFF2Cg&#3EFF2C: %ping%'
+        - '&#9863E7✿'
+        - '&#9863E7✿ &#4498DBs&#4498DBk&#4498DBy&#4498DBg&#4292DFr&#3F8CE2i&#3D86E6d&#3A80E9.&#387AEDa&#3673F1p&#336DF4e&#3167F8x&#2E61FBm&#2C5BFFc&#2C5BFF.&#2C5BFFc&#2C5BFFo'

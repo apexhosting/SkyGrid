@@ -1,0 +1,14 @@
+location: skygrid_overworld:120.458:66.588:-258.435
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&a&lOVERWORLD'
+    height: 0.3
+  - content: '&7Welcome to the &aoverworld!'
+    height: 0.3
+  actions: {}

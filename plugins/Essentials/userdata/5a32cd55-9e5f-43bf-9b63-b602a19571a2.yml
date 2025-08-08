@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 190.190.107.200
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754686645219
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754687639741
+  login: 1754686257437
+money: '0'
+last-account-name: Chesvin1
+lastlocation:
+  world: 2f0a5045-c75a-4818-a5f3-d45922127fea
+  world-name: skygrid_world
+  x: -6.774778242383261
+  y: 127.12129684053917
+  z: -60.854105812417195
+  yaw: 83.40142822265625
+  pitch: 10.800039291381836
+logoutlocation:
+  world: 2f0a5045-c75a-4818-a5f3-d45922127fea
+  world-name: skygrid_world
+  x: 7.524681941596033
+  y: 125.0
+  z: -9.21527652339956
+  yaw: -6.2987470626831055
+  pitch: 16.20009422302246
