@@ -3,11 +3,11 @@
 # with caution, and make sure you know what each option does before configuring.
 # For a reference for any variable inside this file, check out the Spigot wiki at
 # http://www.spigotmc.org/wiki/spigot-configuration/
-# 
+#
 # If you need help with the configuration or have any questions related to Spigot,
-# join us at the IRC or drop by our forums and leave a post.
-# 
-# IRC: #spigot @ irc.spi.gt ( http://www.spigotmc.org/pages/irc/ )
+# join us at the Discord or drop by our forums and leave a post.
+#
+# Discord: https://www.spigotmc.org/go/discord
 # Forums: http://www.spigotmc.org/
 
 settings:
@@ -24,6 +24,8 @@ settings:
   restart-script: ./start.sh
   netty-threads: 4
   attribute:
+    maxAbsorption:
+      max: 2048.0
     maxHealth:
       max: 2048.0
     movementSpeed:
@@ -57,14 +59,24 @@ commands:
   - testforblock
   - tellraw
   log: true
+  enable-spam-exclusions: false
 world-settings:
   default:
+    unload-frozen-chunks: false
+    hopper-can-load-chunks: false
+    seed-ancientcity: 20083232
+    seed-trailruins: 83469867
+    seed-trialchambers: 94251327
+    seed-buriedtreasure: 10387320
+    seed-mineshaft: default
     seed-bastion: 30084232
     seed-fortress: 30084232
     max-entity-collisions: 8
     below-zero-generation-in-existing-chunks: true
     verbose: false
     growth:
+      torchflower-modifier: 100
+      pitcherplant-modifier: 100
       cactus-modifier: 100
       cane-modifier: 100
       melon-modifier: 100
@@ -115,6 +127,7 @@ world-settings:
       exp: 3.0
       item: 2.5
     entity-tracking-range:
+      display: 128
       players: 48
       animals: 48
       monsters: 48

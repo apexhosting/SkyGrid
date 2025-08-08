@@ -1,4 +1,4 @@
-# 
+#
 # - LOCATION_NAME:
 #     World: world
 #     CenterX: 100
@@ -8,6 +8,7 @@
 #     MinY: 0
 #     MaxY: 320
 
+UseLocationsInSameWorld: true
 Enabled: false
 RequirePermission: false
 UseLocationIfAvailable: true

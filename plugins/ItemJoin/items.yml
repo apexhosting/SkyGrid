@@ -1,7 +1,7 @@
 # --{ =-=-=-=-=-=-=-=-=-= ItemJoin's Custom Item Configurations, by RockinChaos =-=-=-=-=-=-=-=-=-= }--
 # See the tutorial page for a more in-depth explanation; https://github.com/RockinChaos/ItemJoin/wiki
 # Join the discord for easy plugin support; https://discord.gg/D5FnJ7C
-# 
+#
 # Modifying the Version will cause this file to break and regenerate.
 items-Version: 8
 items-Delay: 2
@@ -12,11 +12,15 @@ items:
   skull-item:
     id: DIAMOND
     slot: 0
-    name: '&bMy Island'
+    name:
+      '1': '&bSkygrid'
     lore:
-    - '&eClick to go!'
+      '1':
+      - '&eClick to go!'
     interact:
-    - 'op: sg'
+    - 'op: skygrid'
     itemflags: inventory-modify, animate, death-drops, self-drops
-    triggers: join, respawn, world-switch
+    triggers: join, respawn, switchworld
     enabled-worlds: skygrid_world, skygrid_world_nether, skygrid_world_the_end
+    disabled-worlds: skygrid-world, skygrid-world_nether, skygrid-world_the_end, skygrid-world/bentobox,
+      skygrid-world_nether/bentobox, skygrid-world_the_end/bentobox

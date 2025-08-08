@@ -1,3 +1,5 @@
+# DeathMessages by Dreeam__ (Original by MrShawn/Joshb_/CosmoConsole[DeathMessagesPrime Author])
+#
 Gang:
   Enabled: true
   Mobs:
@@ -218,5 +220,17 @@ Gang:
       Radius: 5
       Amount: 4
     goat:
+      Radius: 5
+      Amount: 4
+    warden:
+      Radius: 5
+      Amount: 4
+    bogged:
+      Radius: 5
+      Amount: 4
+    breeze:
+      Radius: 5
+      Amount: 4
+    creaking:
       Radius: 5
       Amount: 4

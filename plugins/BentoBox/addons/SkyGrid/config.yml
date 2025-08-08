@@ -1,0 +1,1298 @@
+# SkyGrid Configuration 2.2.1
+# 
+skygrid:
+  command:
+    # Island Command. What command users will run to access their island.
+    # To define alias, just separate commands with white space.
+    island: skygrid sg
+    # The island admin command.
+    # To define alias, just separate commands with white space.
+    admin: sgadmin sga
+    # The default action for new player command call.
+    # Sub-command of main player command that will be run on first player command call.
+    # By default it is sub-command 'create'.
+    # Added since 1.16.0.
+    new-player-action: create
+    # The default action for player command.
+    # Sub-command of main player command that will be run on each player command call.
+    # By default it is sub-command 'go'.
+    # Added since 1.16.0.
+    default-action: go
+world:
+  chest-fill:
+    # Number of unique items per chest
+    overworld: 5
+    # Nether chest fill setting
+    nether: 5
+    # The End chest fill setting
+    end: 5
+  chest-items:
+    # Chest items will be taken randomly from this list according to the relative probabilities given
+    # Format: Material : Probability
+    # Material values can be found at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+    overworld:
+      water_bucket: 10
+      leather_boots: 10
+      light_blue_dye: 10
+      dragon_breath: 10
+      chainmail_helmet: 10
+      pumpkin_seeds: 10
+      egg: 10
+      music_disc_stal: 10
+      chorus_fruit: 10
+      beef: 10
+      baked_potato: 10
+      green_dye: 10
+      prismarine_crystals: 10
+      jungle_chest_boat: 100
+      recovery_compass: 10
+      slime_ball: 10
+      music_disc_chirp: 10
+      rabbit: 10
+      stick: 10
+      parrot_spawn_egg: 10
+      diamond_boots: 10
+      mule_spawn_egg: 10
+      suspicious_stew: 10
+      echo_shard: 10
+      phantom_membrane: 10
+      cod_spawn_egg: 10
+      wooden_sword: 100
+      glow_ink_sac: 10
+      pufferfish_bucket: 10
+      gunpowder: 10
+      nether_brick: 10
+      glow_squid_spawn_egg: 10
+      lime_dye: 10
+      bucket: 10
+      honeycomb: 10
+      writable_book: 10
+      golden_helmet: 10
+      tropical_fish_spawn_egg: 10
+      zombie_spawn_egg: 10
+      glow_item_frame: 10
+      rabbit_stew: 10
+      white_dye: 10
+      redstone: 100
+      stone_axe: 100
+      coast_armor_trim_smithing_template: 10
+      wild_armor_trim_smithing_template: 10
+      sentry_armor_trim_smithing_template: 10
+      light_gray_dye: 10
+      ender_eye: 10
+      turtle_spawn_egg: 10
+      milk_bucket: 10
+      stone_sword: 100
+      slime_spawn_egg: 10
+      chest_minecart: 100
+      beetroot_soup: 10
+      iron_boots: 10
+      diamond_leggings: 10
+      music_disc_ward: 10
+      end_crystal: 10
+      diamond_helmet: 10
+      glistering_melon_slice: 10
+      vindicator_spawn_egg: 10
+      diamond_chestplate: 10
+      phantom_spawn_egg: 10
+      name_tag: 10
+      rib_armor_trim_smithing_template: 10
+      guardian_spawn_egg: 10
+      stone_pickaxe: 100
+      iron_helmet: 10
+      music_disc_blocks: 10
+      wooden_hoe: 100
+      golden_axe: 100
+      melon_slice: 10
+      iron_leggings: 10
+      chainmail_chestplate: 10
+      cherry_chest_boat: 100
+      acacia_chest_boat: 100
+      brown_dye: 10
+      vex_armor_trim_smithing_template: 10
+      cooked_rabbit: 10
+      allay_spawn_egg: 10
+      heart_of_the_sea: 10
+      amethyst_shard: 100
+      salmon_bucket: 10
+      spyglass: 10
+      charcoal: 100
+      dune_armor_trim_smithing_template: 10
+      cooked_porkchop: 10
+      netherite_helmet: 1
+      saddle: 100
+      lingering_potion: 10
+      cooked_beef: 10
+      wither_spawn_egg: 1
+      birch_chest_boat: 100
+      pink_dye: 10
+      zombified_piglin_spawn_egg: 10
+      iron_axe: 100
+      gold_ingot: 100
+      warped_fungus_on_a_stick: 100
+      drowned_spawn_egg: 10
+      armor_stand: 10
+      wheat_seeds: 10
+      mutton: 10
+      brush: 10
+      knowledge_book: 10
+      stone_shovel: 100
+      zombie_horse_spawn_egg: 10
+      skull_banner_pattern: 10
+      music_disc_strad: 10
+      firework_star: 10
+      ward_armor_trim_smithing_template: 10
+      furnace_minecart: 100
+      music_disc_mellohi: 10
+      mangrove_boat: 100
+      iron_golem_spawn_egg: 10
+      rabbit_foot: 10
+      diamond_sword: 100
+      mojang_banner_pattern: 10
+      cooked_chicken: 10
+      golden_hoe: 100
+      bat_spawn_egg: 10
+      leather_leggings: 10
+      mushroom_stew: 10
+      dolphin_spawn_egg: 10
+      flint: 10
+      armadillo_scute: 100
+      emerald: 100
+      cocoa_beans: 10
+      string: 10
+      dark_oak_boat: 100
+      cooked_mutton: 10
+      book: 10
+      wooden_shovel: 100
+      snout_armor_trim_smithing_template: 10
+      bamboo_chest_raft: 100
+      bamboo_raft: 100
+      husk_spawn_egg: 10
+      zombie_villager_spawn_egg: 10
+      apple: 100
+      elder_guardian_spawn_egg: 10
+      spider_eye: 10
+      sheep_spawn_egg: 10
+      golden_boots: 10
+      diamond_axe: 10
+      turtle_helmet: 100
+      pumpkin_pie: 10
+      squid_spawn_egg: 10
+      goat_horn: 10
+      gold_nugget: 10
+      trident: 10
+      cave_spider_spawn_egg: 10
+      wooden_pickaxe: 100
+      diamond_pickaxe: 10
+      chicken_spawn_egg: 10
+      bone: 10
+      warden_spawn_egg: 1
+      golden_carrot: 10
+      gray_dye: 10
+      ocelot_spawn_egg: 10
+      enchanted_golden_apple: 10
+      melon_seeds: 10
+      music_disc_cat: 10
+      feather: 10
+      trader_llama_spawn_egg: 10
+      purple_dye: 10
+      crossbow: 10
+      honey_bottle: 10
+      iron_chestplate: 10
+      fire_charge: 10
+      diamond_shovel: 100
+      axolotl_spawn_egg: 10
+      powder_snow_bucket: 10
+      skeleton_spawn_egg: 10
+      pufferfish_spawn_egg: 10
+      experience_bottle: 10
+      iron_sword: 100
+      firework_rocket: 10
+      goat_spawn_egg: 10
+      golden_leggings: 10
+      wolf_armor: 100
+      endermite_spawn_egg: 10
+      cookie: 10
+      oak_chest_boat: 100
+      magenta_dye: 10
+      music_disc_pigstep: 10
+      leather: 10
+      birch_boat: 100
+      witch_spawn_egg: 10
+      minecart: 100
+      wandering_trader_spawn_egg: 10
+      tadpole_bucket: 10
+      elytra: 100
+      spectral_arrow: 10
+      villager_spawn_egg: 10
+      oak_boat: 100
+      flint_and_steel: 100
+      snowball: 10
+      music_disc_5: 10
+      nautilus_shell: 10
+      shield: 10
+      carrot_on_a_stick: 100
+      glass_bottle: 10
+      leather_chestplate: 10
+      bee_spawn_egg: 10
+      totem_of_undying: 1
+      snow_golem_spawn_egg: 10
+      axolotl_bucket: 10
+      globe_banner_pattern: 10
+      tropical_fish: 10
+      red_dye: 10
+      creeper_banner_pattern: 10
+      popped_chorus_fruit: 10
+      nether_star: 10
+      iron_ingot: 100
+      tipped_arrow: 10
+      dark_oak_chest_boat: 100
+      music_disc_otherside: 10
+      polar_bear_spawn_egg: 10
+      potato: 10
+      sniffer_spawn_egg: 10
+      ender_pearl: 10
+      lapis_lazuli: 100
+      poisonous_potato: 10
+      music_disc_wait: 10
+      mooshroom_spawn_egg: 10
+      bundle: 10
+      map: 10
+      black_dye: 10
+      lava_bucket: 10
+      netherite_boots: 1
+      bread: 10
+      golden_apple: 10
+      tropical_fish_bucket: 10
+      rotten_flesh: 10
+      dried_kelp: 10
+      chainmail_leggings: 10
+      tnt_minecart: 100
+      evoker_spawn_egg: 10
+      lead: 10
+      prismarine_shard: 10
+      stone_hoe: 100
+      stray_spawn_egg: 10
+      iron_shovel: 100
+      beetroot_seeds: 10
+      panda_spawn_egg: 10
+      cod: 10
+      cooked_salmon: 10
+      disc_fragment_5: 10
+      raw_iron: 100
+      golden_sword: 100
+      netherite_upgrade_smithing_template: 10
+      arrow: 100
+      cow_spawn_egg: 10
+      clay_ball: 10
+      music_disc_13: 10
+      music_disc_11: 10
+      porkchop: 10
+      wooden_axe: 100
+      spruce_boat: 100
+      vex_spawn_egg: 10
+      tide_armor_trim_smithing_template: 10
+      shears: 10
+      enderman_spawn_egg: 10
+      wolf_spawn_egg: 10
+      splash_potion: 10
+      iron_nugget: 10
+      donkey_spawn_egg: 10
+      rabbit_hide: 10
+      chainmail_boots: 10
+      pillager_spawn_egg: 10
+      enchanted_book: 10
+      jungle_boat: 100
+      glow_berries: 10
+      fox_spawn_egg: 10
+      salmon: 10
+      diamond_hoe: 10
+      frog_spawn_egg: 10
+      clock: 10
+      llama_spawn_egg: 10
+      acacia_boat: 100
+      item_frame: 10
+      flower_banner_pattern: 10
+      camel_spawn_egg: 10
+      creeper_spawn_egg: 10
+      compass: 10
+      coal: 100
+      leather_helmet: 10
+      turtle_scute: 100
+      blue_dye: 10
+      sugar: 10
+      cat_spawn_egg: 10
+      music_disc_far: 10
+      iron_hoe: 100
+      copper_ingot: 100
+      chicken: 10
+      cod_bucket: 10
+      spider_spawn_egg: 10
+      eye_armor_trim_smithing_template: 10
+      golden_pickaxe: 100
+      sweet_berries: 10
+      ink_sac: 10
+      spire_armor_trim_smithing_template: 10
+      bow: 100
+      bowl: 10
+      orange_dye: 10
+      mangrove_chest_boat: 100
+      cherry_boat: 100
+      tadpole_spawn_egg: 10
+      paper: 10
+      bone_meal: 10
+      cooked_cod: 10
+      iron_pickaxe: 100
+      brick: 10
+      yellow_dye: 10
+      golden_chestplate: 10
+      netherite_leggings: 1
+      golden_shovel: 100
+      fishing_rod: 10
+      netherite_chestplate: 1
+      pufferfish: 10
+      horse_spawn_egg: 10
+      raw_gold: 100
+      quartz: 100
+      salmon_spawn_egg: 10
+      silverfish_spawn_egg: 10
+      fermented_spider_eye: 10
+      raw_copper: 100
+      pig_spawn_egg: 10
+      beetroot: 10
+      torchflower_seeds: 10
+      hopper_minecart: 100
+      music_disc_mall: 10
+      diamond: 100
+      cyan_dye: 10
+      rabbit_spawn_egg: 10
+      painting: 10
+      ravager_spawn_egg: 10
+      spruce_chest_boat: 100
+      carrot: 10
+    nether:
+      golden_sword: 10
+      cooked_porkchop: 10
+      netherite_helmet: 1
+      piglin_brute_spawn_egg: 10
+      arrow: 10
+      fire_charge: 10
+      porkchop: 10
+      blaze_rod: 10
+      warped_fungus_on_a_stick: 10
+      gold_ingot: 10
+      experience_bottle: 10
+      golden_horse_armor: 10
+      enderman_spawn_egg: 10
+      netherite_sword: 1
+      ghast_tear: 10
+      golden_leggings: 10
+      blaze_spawn_egg: 10
+      iron_horse_armor: 10
+      netherite_axe: 1
+      nether_brick: 10
+      furnace_minecart: 10
+      minecart: 10
+      golden_hoe: 10
+      diamond_horse_armor: 10
+      glowstone_dust: 10
+      elytra: 10
+      spectral_arrow: 10
+      golden_helmet: 10
+      flint: 10
+      netherite_shovel: 1
+      flint_and_steel: 10
+      snowball: 10
+      piglin_spawn_egg: 10
+      emerald: 10
+      carrot_on_a_stick: 10
+      netherite_ingot: 10
+      netherite_scrap: 10
+      ender_eye: 10
+      golden_pickaxe: 10
+      hoglin_spawn_egg: 10
+      totem_of_undying: 10
+      bow: 10
+      chest_minecart: 10
+      nether_star: 1
+      apple: 10
+      tipped_arrow: 10
+      magma_cube_spawn_egg: 10
+      zoglin_spawn_egg: 10
+      golden_boots: 10
+      ender_pearl: 10
+      golden_chestplate: 10
+      netherite_pickaxe: 1
+      netherite_leggings: 1
+      golden_shovel: 10
+      lava_bucket: 10
+      fishing_rod: 10
+      netherite_chestplate: 1
+      netherite_boots: 1
+      golden_axe: 10
+      gold_nugget: 10
+      quartz: 10
+      raw_gold: 10
+      tnt_minecart: 10
+      bone: 10
+      leather_horse_armor: 10
+      blaze_powder: 10
+      hopper_minecart: 10
+      diamond: 10
+      magma_cream: 10
+      netherite_hoe: 1
+    end:
+      light_blue_dye: 10
+      dune_armor_trim_smithing_template: 10
+      netherite_upgrade_smithing_template: 10
+      coast_armor_trim_smithing_template: 10
+      purple_dye: 10
+      wild_armor_trim_smithing_template: 10
+      sentry_armor_trim_smithing_template: 10
+      crossbow: 10
+      arrow: 10
+      eye_armor_trim_smithing_template: 10
+      totem_of_undying: 10
+      snout_armor_trim_smithing_template: 10
+      chorus_fruit: 10
+      spire_armor_trim_smithing_template: 10
+      shulker_spawn_egg: 10
+      bow: 10
+      diamond_shovel: 10
+      popped_chorus_fruit: 10
+      apple: 10
+      tide_armor_trim_smithing_template: 10
+      end_crystal: 10
+      enderman_spawn_egg: 10
+      firework_rocket: 10
+      diamond_axe: 10
+      rib_armor_trim_smithing_template: 10
+      bread: 10
+      diamond_pickaxe: 10
+      firework_star: 10
+      quartz: 10
+      ward_armor_trim_smithing_template: 10
+      diamond_hoe: 10
+      magenta_dye: 10
+      diamond_sword: 10
+      vex_armor_trim_smithing_template: 10
+      diamond: 10
+      elytra: 10
+      coal: 10
+      charcoal: 10
+      flint_and_steel: 10
+      shulker_shell: 10
+      emerald: 10
+  # World block types. If the material cannot be placed, bedrock will be used.
+  # Format: Material : Probability
+  # Block types must be Bukkit Material types.
+  # Chests have different items in them in different world types.
+  # Over world blocks. Beware of making too many chests, they can lag a lot.
+  blocks:
+    oak_sapling: 101
+    polished_diorite: 10
+    lime_terracotta: 10
+    mossy_cobblestone: 10
+    honey_block: 10
+    diamond_ore: 10
+    brain_coral_block: 10
+    azure_bluet: 10
+    amethyst_cluster: 10
+    podzol: 4
+    cyan_wool: 10
+    andesite: 90
+    acacia_leaves: 8
+    fire_coral_block: 10
+    packed_ice: 10
+    dirt_path: 7
+    scaffolding: 10
+    dark_oak_planks: 10
+    allium: 102
+    large_fern: 8
+    exposed_cut_copper: 10
+    jungle_leaves: 100
+    light_blue_concrete: 10
+    lapis_ore: 6
+    black_stained_glass: 10
+    acacia_log: 20
+    dripstone_block: 10
+    peony: 7
+    dark_oak_log: 100
+    pointed_dripstone: 10
+    sponge: 10
+    red_sand: 20
+    rooted_dirt: 10
+    poppy: 5
+    bone_block: 10
+    cyan_terracotta: 10
+    cut_sandstone: 10
+    chiseled_stone_bricks: 10
+    clay: 5
+    raw_copper_block: 10
+    cactus: 6
+    wheat: 4
+    green_concrete: 10
+    spruce_log: 3
+    gray_glazed_terracotta: 10
+    black_terracotta: 10
+    white_wool: 10
+    pink_stained_glass: 10
+    dead_fire_coral_block: 10
+    exposed_copper: 10
+    waxed_cut_copper: 10
+    white_glazed_terracotta: 10
+    light_gray_wool: 10
+    orange_terracotta: 10
+    sunflower: 3
+    red_mushroom_block: 10
+    oxidized_cut_copper: 10
+    raw_iron_block: 10
+    spruce_leaves: 9
+    powder_snow_cauldron: 10
+    purple_terracotta: 10
+    stripped_oak_log: 100
+    mycelium: 2
+    smooth_red_sandstone: 10
+    polished_granite: 10
+    light_gray_terracotta: 10
+    chiseled_sandstone: 10
+    polished_deepslate: 10
+    gray_terracotta: 10
+    redstone_ore: 3
+    sea_lantern: 10
+    stripped_birch_log: 100
+    calcite: 10
+    hay_block: 10
+    red_stained_glass: 10
+    farmland: 7
+    black_concrete: 10
+    dandelion: 106
+    chiseled_deepslate: 10
+    red_wool: 10
+    rose_bush: 8
+    polished_blackstone: 10
+    black_wool: 10
+    yellow_concrete: 10
+    cracked_deepslate_bricks: 10
+    waxed_weathered_cut_copper: 10
+    melon: 105
+    oak_leaves: 4
+    composter: 10
+    light_gray_concrete: 10
+    brown_concrete: 10
+    copper_ore: 10
+    obsidian: 10
+    glass: 10
+    chest: 105
+    cyan_concrete: 10
+    stripped_birch_wood: 100
+    bubble_coral_block: 10
+    red_terracotta: 10
+    sticky_piston: 10
+    gray_stained_glass: 10
+    frosted_ice: 10
+    sand: 50
+    birch_wood: 106
+    dark_oak_leaves: 9
+    waxed_copper_block: 10
+    coarse_dirt: 107
+    jungle_sapling: 109
+    amethyst_block: 10
+    mushroom_stem: 10
+    dead_tube_coral_block: 10
+    red_concrete: 10
+    weathered_copper: 10
+    purple_glazed_terracotta: 10
+    white_terracotta: 10
+    dead_brain_coral_block: 10
+    oxidized_copper: 10
+    polished_basalt: 10
+    pink_glazed_terracotta: 10
+    lime_wool: 10
+    lilac: 7
+    lava: 5
+    raw_gold_block: 10
+    small_dripleaf: 10
+    redstone_lamp: 10
+    blue_orchid: 10
+    magenta_glazed_terracotta: 10
+    orange_wool: 10
+    jungle_wood: 20
+    coal_block: 10
+    wet_sponge: 10
+    brown_mushroom_block: 10
+    yellow_wool: 10
+    birch_leaves: 9
+    stripped_dark_oak_wood: 100
+    yellow_terracotta: 10
+    pink_terracotta: 10
+    end_stone_bricks: 10
+    magenta_terracotta: 10
+    target: 10
+    stone: 1080
+    sugar_cane: 4
+    tall_grass: 103
+    waxed_weathered_copper: 10
+    orange_stained_glass: 10
+    magenta_concrete: 10
+    red_sandstone: 109
+    horn_coral_block: 10
+    chiseled_red_sandstone: 10
+    tube_coral_block: 10
+    snow_block: 10
+    green_stained_glass: 10
+    light_blue_wool: 10
+    light_blue_stained_glass: 10
+    prismarine_bricks: 10
+    fern: 4
+    white_tulip: 2
+    acacia_sapling: 107
+    copper_block: 5
+    orange_glazed_terracotta: 10
+    spruce_wood: 9
+    orange_tulip: 100
+    diorite: 2
+    black_glazed_terracotta: 10
+    dark_oak_sapling: 3
+    purple_concrete: 10
+    cobweb: 7
+    bee_nest: 10
+    bookshelf: 100
+    lime_glazed_terracotta: 10
+    grass_block: 200
+    medium_amethyst_bud: 10
+    gravel: 20
+    waxed_oxidized_copper: 10
+    lava_cauldron: 10
+    stripped_jungle_log: 100
+    blue_glazed_terracotta: 10
+    tnt: 10
+    gray_concrete: 10
+    oxeye_daisy: 6
+    dead_bush: 10
+    weathered_cut_copper: 10
+    acacia_wood: 106
+    azalea_leaves: 10
+    large_amethyst_bud: 10
+    tinted_glass: 10
+    lime_stained_glass: 10
+    blue_wool: 10
+    blue_terracotta: 10
+    sandstone: 1020
+    small_amethyst_bud: 10
+    magenta_stained_glass: 10
+    stripped_dark_oak_log: 100
+    yellow_stained_glass: 10
+    brown_stained_glass: 10
+    barrel: 10
+    light_gray_stained_glass: 10
+    slime_block: 10
+    acacia_planks: 10
+    iron_ore: 100
+    spawner: 5
+    dead_bubble_coral_block: 10
+    brown_wool: 10
+    smooth_stone: 10
+    spruce_sapling: 2
+    prismarine: 3
+    waxed_exposed_copper: 10
+    mossy_stone_bricks: 10
+    stripped_jungle_wood: 100
+    stripped_acacia_wood: 100
+    lime_concrete: 10
+    pink_tulip: 8
+    brown_mushroom: 8
+    blue_concrete: 10
+    blue_ice: 10
+    smooth_quartz: 10
+    beetroots: 9
+    spruce_planks: 10
+    light_blue_glazed_terracotta: 10
+    pink_wool: 10
+    brown_terracotta: 10
+    waxed_oxidized_cut_copper: 10
+    water_cauldron: 10
+    light_gray_glazed_terracotta: 10
+    terracotta: 10
+    dirt: 10
+    green_wool: 10
+    blue_stained_glass: 10
+    dark_oak_wood: 108
+    moss_block: 10
+    green_terracotta: 10
+    azalea: 10
+    red_glazed_terracotta: 10
+    white_concrete: 10
+    red_tulip: 3
+    oak_log: 100
+    oak_wood: 109
+    jungle_planks: 10
+    coal_ore: 70
+    snow: 10
+    birch_sapling: 8
+    waxed_exposed_cut_copper: 10
+    light_blue_terracotta: 10
+    emerald_ore: 5
+    polished_andesite: 10
+    cut_red_sandstone: 10
+    stripped_spruce_log: 100
+    brown_glazed_terracotta: 10
+    shroomlight: 10
+    dead_horn_coral_block: 10
+    stripped_acacia_log: 100
+    stripped_spruce_wood: 100
+    sculk_sensor: 10
+    stone_bricks: 10
+    stripped_oak_wood: 100
+    cracked_stone_bricks: 10
+    cut_copper: 10
+    cyan_glazed_terracotta: 10
+    smooth_sandstone: 10
+    green_glazed_terracotta: 10
+    cobblestone: 50
+    redstone_block: 10
+    honeycomb_block: 10
+    jungle_log: 107
+    cyan_stained_glass: 10
+    birch_log: 2
+    bricks: 10
+    birch_planks: 10
+    petrified_oak_slab: 10
+    gold_ore: 3
+    oak_planks: 10
+    gray_wool: 10
+    white_stained_glass: 10
+    chiseled_quartz_block: 10
+    dark_prismarine: 3
+    smooth_basalt: 10
+    yellow_glazed_terracotta: 10
+    lodestone: 10
+    granite: 50
+    red_mushroom: 8
+    infested_cobblestone: 10
+    pumpkin: 9
+    pink_concrete: 10
+    orange_concrete: 10
+  nether:
+    # Generate SkyGrid Nether - if this is false, the nether world will not be made
+    generate: true
+    # Nether block types
+    # Beware with glowstone and lava - the lighting calcs will lag the
+    # server badly if there are too many blocks.
+    blocks:
+      gilded_blackstone: 100
+      cracked_polished_blackstone_bricks: 102
+      warped_roots: 10
+      respawn_anchor: 10
+      crimson_planks: 1000
+      soul_sand: 90
+      nether_gold_ore: 102
+      bone_block: 100
+      stripped_warped_hyphae: 1000
+      glowstone: 2
+      basalt: 20
+      lava: 10
+      stripped_crimson_stem: 1000
+      nether_wart: 109
+      stripped_warped_stem: 1000
+      polished_blackstone_brick_stairs: 102
+      crying_obsidian: 100
+      netherrack: 200
+      nether_bricks: 102
+      red_nether_bricks: 102
+      chiseled_polished_blackstone: 102
+      soul_soil: 80
+      warped_nylium: 10
+      nether_quartz_ore: 105
+      chiseled_nether_bricks: 102
+      obsidian: 100
+      chest: 105
+      cobweb: 7
+      stripped_crimson_hyphae: 1000
+      warped_hyphae: 10
+      cracked_nether_bricks: 100
+      gravel: 100
+      ancient_debris: 100
+      spawner: 2
+      netherite_block: 100
+      warped_fungus: 10
+      polished_blackstone_bricks: 102
+      magma_block: 10
+      warped_wart_block: 10
+      nether_wart_block: 102
+      warped_planks: 10
+      blackstone: 100
+    # This option indicates if nether portals should be linked via dimensions.
+    # Option will simulate vanilla portal mechanics that links portals together
+    # or creates a new portal, if there is not a portal in that dimension.
+    # Added since 1.16.
+    create-and-link-portals: false
+  end:
+    # Generate SkyGrid End - if this is false, the end world will not be made
+    generate: true
+    # The End blocks.
+    blocks:
+      gravel: 100
+      spawner: 10
+      obsidian: 5
+      chest: 10
+      end_stone: 200
+      purple_stained_glass: 50
+      purpur_block: 50
+      end_rod: 10
+      air: 200
+      chorus_plant: 2
+    # This option indicates if obsidian platform in the end should be generated
+    # when player enters the end world.
+    # Added since 1.16.
+    create-obsidian-platform: true
+  # The probability of a frame being created in a chunk. Frames are always at y=0.
+  end-frame-probability: 0.1
+  # Friendly name for this world. Used in admin commands. Must be a single word
+  friendly-name: SkyGrid
+  # Name of the world - if it does not exist then it will be generated.
+  # It acts like a prefix for nether and end
+  world-name: skygrid-world
+  # World difficulty setting - PEACEFUL, EASY, NORMAL, HARD
+  # Other plugins may override this setting
+  difficulty: NORMAL
+  # Start at these coordinates.
+  # /!\ BentoBox currently does not support changing this value mid-game. If you do need to change it, do a full reset of your databases and worlds.
+  start-x: 0
+  # /!\ BentoBox currently does not support changing this value mid-game. If you do need to change it, do a full reset of your databases and worlds.
+  start-z: 0
+  # SkyGrid height
+  # This is the height of the top sky grid layer. 255 max.
+  skygrid-height: 128
+  # The number of concurrent areas a player can have
+  # A value of 0 will use the BentoBox config.yml default
+  concurrent-area: 1
+  # Disallow team members from having their own area.
+  disallow-team-member-areas: true
+  # End Frame height
+  # This is the height where end frames will generate.
+  # Added since 1.20.0.
+  end-frame-height: 3
+  # Space around new players in blocks (will be rounded up to nearest 16 blocks)
+  space-around-players: 1000
+  # Default protection radius around player's home (so total size is 2x this)
+  protection-range: 50
+  # The default game mode for this world. Players will be set to this mode when they create
+  # a new island for example. Options are SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR
+  default-game-mode: SURVIVAL
+  # The maximum number of players a player can ban at any one time in this game mode.
+  # The permission acidarea.ban.maxlimit.X where X is a number can also be used per player
+  # -1 = unlimited
+  ban-limit: -1
+  # Mob white list - these mobs will NOT be removed when logging in or doing /island
+  remove-mobs-whitelist:
+  - zombified_piglin
+  - wither
+  - zombie_villager
+  - guardian
+  # World flags. These are boolean settings for various flags for this world
+  flags:
+    DRAGON_EGG: true
+    ISLAND_RESPAWN: true
+    CREEPER_GRIEFING: false
+    LOCK: true
+    PETS_STAY_AT_HOME: true
+    NATURAL_SPAWNING_OUTSIDE_RANGE: true
+    HURT_TAMED_ANIMALS: true
+    ANVIL: true
+    TRAPPED_CHEST: true
+    TREES_GROWING_OUTSIDE_RANGE: false
+    BOOKSHELF: true
+    HARVEST: true
+    FROST_WALKER: true
+    COLLECT_LAVA: true
+    LEVER: true
+    CAKE: true
+    HURT_MONSTERS: true
+    CHANGE_SETTINGS: true
+    CLEAN_SUPER_FLAT: false
+    SIGN_EDITING: true
+    TRADING: true
+    EGGS: true
+    CHEST: true
+    ENTER_EXIT_MESSAGES: true
+    FLINT_AND_STEEL: true
+    SCULK_SENSOR: true
+    CROP_TRAMPLE: true
+    DROPPER: true
+    OBSIDIAN_SCOOPING: true
+    TNT_PRIMING: true
+    COLLECT_WATER: true
+    AXOLOTL_SCOOPING: true
+    BUTTON: true
+    COMPOSTER: true
+    COMMAND_RANKS: true
+    CRAFTER: true
+    TRAPDOOR: true
+    EXPERIENCE_BOTTLE_THROWING: true
+    DYE: true
+    HIVE: true
+    ITEM_FRAME: true
+    CROP_PLANTING: true
+    CRAFTING: true
+    ENCHANTING: true
+    SHEARING: true
+    BOAT: true
+    BED: true
+    SPAWN_EGGS: true
+    SCULK_SHRIEKER: true
+    SMITHING: true
+    EXPERIENCE_PICKUP: true
+    PREVENT_TELEPORT_WHEN_FALLING: false
+    HOPPER: true
+    CANDLES: true
+    LEASH: true
+    BREAK_BLOCKS: true
+    MOUNT_INVENTORY: true
+    OFFLINE_REDSTONE: true
+    JUKEBOX: true
+    POTION_THROWING: true
+    HURT_ANIMALS: true
+    LOOM: true
+    REDSTONE: true
+    VISITOR_KEEP_INVENTORY: false
+    BUCKET: true
+    ENDER_PEARL: true
+    BELL_RINGING: true
+    DOOR: true
+    BREAK_HOPPERS: true
+    PODZOL: false
+    FURNACE: true
+    LIQUIDS_FLOWING_OUT: false
+    MINECART: true
+    FISH_SCOOPING: true
+    END_PORTAL: true
+    BREEDING: true
+    HURT_VILLAGERS: true
+    TURTLE_EGGS: true
+    BREAK_SPAWNERS: true
+    ELYTRA: true
+    RIDING: true
+    ARMOR_STAND: true
+    NAME_TAG: true
+    ENDERMAN_GRIEFING: true
+    ITEM_DROP: true
+    NOTE_BLOCK: true
+    NETHER_PORTAL: true
+    LECTERN: true
+    REMOVE_END_EXIT_ISLAND: true
+    GRINDSTONE: true
+    OFFLINE_GROWTH: true
+    SHULKER_BOX: true
+    ITEM_PICKUP: true
+    BREWING: true
+    STONECUTTING: true
+    FIRE_EXTINGUISH: true
+    ALLAY: true
+    BEACON: true
+    PRESSURE_PLATE: true
+    PLACE_BLOCKS: true
+    REMOVE_MOBS: true
+    FLOWER_POT: true
+    MILKING: true
+    DISPENSER: true
+    GATE: true
+    CHORUS_FRUIT: true
+    CONTAINER: true
+    BARREL: true
+    CARTOGRAPHY: true
+    COLLECT_POWDERED_SNOW: true
+  # These are the default protection settings protected areas.
+  # The value is the minimum island rank required to do the action
+  # Ranks are: Visitor = 0, Member = 900, Owner = 1000
+  default-protection-flags:
+    HURT_ANIMALS: 500
+    LOOM: 500
+    DRAGON_EGG: 500
+    REDSTONE: 500
+    BUCKET: 500
+    LOCK: 0
+    ENDER_PEARL: 500
+    BELL_RINGING: 500
+    DOOR: 500
+    BREAK_HOPPERS: 500
+    FURNACE: 500
+    HURT_TAMED_ANIMALS: 500
+    ANVIL: 500
+    MINECART: 500
+    FISH_SCOOPING: 500
+    TRAPPED_CHEST: 500
+    END_PORTAL: 500
+    BREEDING: 500
+    HURT_VILLAGERS: 500
+    BOOKSHELF: 500
+    HARVEST: 500
+    FROST_WALKER: 500
+    TURTLE_EGGS: 500
+    COLLECT_LAVA: 500
+    BREAK_SPAWNERS: 500
+    LEVER: 500
+    ELYTRA: 0
+    CAKE: 500
+    HURT_MONSTERS: 500
+    RIDING: 500
+    ARMOR_STAND: 500
+    NAME_TAG: 500
+    CHANGE_SETTINGS: 1000
+    SIGN_EDITING: 500
+    TRADING: 500
+    EGGS: 500
+    ITEM_DROP: 500
+    CHEST: 500
+    NOTE_BLOCK: 500
+    FLINT_AND_STEEL: 500
+    NETHER_PORTAL: 500
+    SCULK_SENSOR: 500
+    LECTERN: 500
+    GRINDSTONE: 500
+    SHULKER_BOX: 500
+    CROP_TRAMPLE: 500
+    ITEM_PICKUP: 500
+    BREWING: 500
+    DROPPER: 500
+    TNT_PRIMING: 500
+    COLLECT_WATER: 500
+    AXOLOTL_SCOOPING: 500
+    BUTTON: 500
+    COMPOSTER: 500
+    STONECUTTING: 500
+    FIRE_EXTINGUISH: 500
+    COMMAND_RANKS: 500
+    ALLAY: 500
+    BEACON: 500
+    CRAFTER: 500
+    TRAPDOOR: 500
+    EXPERIENCE_BOTTLE_THROWING: 500
+    PRESSURE_PLATE: 500
+    DYE: 500
+    HIVE: 500
+    ITEM_FRAME: 500
+    PLACE_BLOCKS: 500
+    CROP_PLANTING: 500
+    CRAFTING: 500
+    ENCHANTING: 500
+    SHEARING: 500
+    FLOWER_POT: 500
+    BOAT: 500
+    BED: 500
+    SPAWN_EGGS: 500
+    MILKING: 500
+    DISPENSER: 500
+    SCULK_SHRIEKER: 500
+    GATE: 500
+    SMITHING: 500
+    EXPERIENCE_PICKUP: 500
+    HOPPER: 500
+    CANDLES: 500
+    LEASH: 500
+    BREAK_BLOCKS: 500
+    MOUNT_INVENTORY: 500
+    CHORUS_FRUIT: 500
+    CONTAINER: 500
+    BARREL: 500
+    JUKEBOX: 500
+    POTION_THROWING: 500
+    CARTOGRAPHY: 500
+    COLLECT_POWDERED_SNOW: 500
+  # These are the default settings for new protected areas
+  default-settings:
+    PVP_END: false
+    PVP_NETHER: false
+    ENDERMAN_TELEPORT: true
+    LEAF_DECAY: true
+    ANIMAL_NATURAL_SPAWN: true
+    MONSTER_NATURAL_SPAWN: true
+    SHULKER_TELEPORT: true
+    FIRE_SPREAD: true
+    FIRE_BURNING: true
+    COMMAND_RANKS: true
+    PVP_OVERWORLD: false
+    MONSTER_SPAWNERS_SPAWN: true
+    TNT_DAMAGE: true
+    FIRE_IGNITE: true
+    ANIMAL_SPAWNERS_SPAWN: true
+    BLOCK_EXPLODE_DAMAGE: true
+  # These settings/flags are hidden from users
+  # Ops can toggle hiding in-game using SHIFT-LEFT-CLICK on flags in settings
+  hidden-flags: []
+  # Visitor banned commands - Visitors to islands cannot use these commands in this world
+  visitor-banned-commands: []
+  # Falling banned commands - players cannot use these commands when falling
+  # if the PREVENT_TELEPORT_WHEN_FALLING world setting flag is active
+  falling-banned-commands:
+  - warp
+  - spawn
+area:
+  # Default max team size
+  # Permission size cannot be less than the default below. 
+  max-team-size: 4
+  # Default maximum number of coop rank members per area
+  # Players can have the skygrid.coop.maxsize.<number> permission to be bigger but
+  # permission size cannot be less than the default below. 
+  # Added since 1.13.0.
+  max-coop-size: 4
+  # Default maximum number of trusted rank members per area
+  # Players can have the skygrid.trust.maxsize.<number> permission to be bigger but
+  # permission size cannot be less than the default below. 
+  # Added since 1.13.0.
+  max-trusted-size: 4
+  # Default maximum number of homes a player can have. Min = 1
+  # Accessed via /sg sethome <number> or /sg go <number>
+  max-homes: 5
+  reset:
+    # How many resets a player is allowed (override with /sgadmin clearresets <player>)
+    # Value of -1 means unlimited, 0 means hardcore - no resets.
+    # Example, 2 resets means they get 2 resets or 3 islands lifetime
+    reset-limit: -1
+    # Kicked or leaving players lose resets
+    # Players who leave a team will lose a reset chance
+    # If a player has zero resets left and leaves a team, they cannot make a new
+    # island by themselves and can only join a team.
+    # Leave this true to avoid players exploiting free islands
+    leavers-lose-reset: false
+    # Allow kicked players to keep their inventory.
+    # Overrides the on-leave inventory reset for kicked players.
+    kicked-keep-inventory: false
+    on-join:
+      # What should reset when the player joins or starts new
+      # Reset Money - if this is true, will reset the player's money to the starting money
+      # Recommendation is that this is set to true, but if you run multi-worlds
+      # make sure your economy handles multi-worlds too.
+      money: false
+      # Reset inventory - if true, the player's inventory will be cleared.
+      # Note: if you have MultiInv running or a similar inventory control plugin, that
+      # plugin may still reset the inventory when the world changes.
+      inventory: false
+      # Reset health - if true, the player's health will be reset.
+      health: true
+      # Reset hunger - if true, the player's hunger will be reset.
+      hunger: true
+      # Reset experience points - if true, the player's experience will be reset.
+      exp: false
+      # Reset Ender Chest - if true, the player's Ender Chest will be cleared.
+      ender-chest: false
+    on-leave:
+      # What should reset when the player leaves or is kicked
+      # Reset Money - if this is true, will reset the player's money to the starting money
+      # Recommendation is that this is set to true, but if you run multi-worlds
+      # make sure your economy handles multi-worlds too.
+      money: false
+      # Reset inventory - if true, the player's inventory will be cleared.
+      # Note: if you have MultiInv running or a similar inventory control plugin, that
+      # plugin may still reset the inventory when the world changes.
+      inventory: false
+      # Reset health - if true, the player's health will be reset.
+      health: false
+      # Reset hunger - if true, the player's hunger will be reset.
+      hunger: false
+      # Reset experience - if true, the player's experience will be reset.
+      exp: false
+      # Reset Ender Chest - if true, the player's Ender Chest will be cleared.
+      ender-chest: false
+  create-area-on-first-login:
+    # Toggles the automatic area creation upon the player's first login on your server.
+    # If set to true,
+    #    * Upon connecting to your server for the first time, the player will be told that
+    #     an area will be created for him.
+    #   * An area will be created for the player without needing him to run the create command.
+    # If set to false, this will disable this feature entirely.
+    # Warning:
+    #   * If you are running multiple gamemodes on your server, and all of them have
+    #     this feature enabled, an area in all the gamemodes will be created simultaneously.
+    #     However, it is impossible to know on which area the player will be teleported to afterwards.
+    #   * Area creation can be resource-intensive, please consider the options below to help mitigate
+    #     the potential issues, especially if you expect a lot of players to connect to your server
+    #     in a limited period of time.
+    enable: false
+    # Time in seconds after the player logged in, before his area gets created.
+    # If set to 0 or less, the island will be created directly upon the player's login.
+    # It is recommended to keep this value under a minute's time.
+    delay: 5
+    # Toggles whether the area creation should be aborted if the player logged off while the
+    # delay (see the option above) has not worn off yet.
+    # If set to true,
+    #   * If the player has logged off the server while the delay (see the option above) has not
+    #     worn off yet, this will cancel the area creation.
+    #   * If the player relogs afterward, since he will not be recognized as a new player, no area
+    #     would be created for him.
+    #   * If the area creation started before the player logged off, it will continue.
+    # If set to false, the player's area will be created even if he went offline in the meantime.
+    # Note this option has no effect if the delay (see the option above) is set to 0 or less.
+    abort-on-logout: true
+  commands:
+    # List of commands to run when a player joins.
+    # These commands are run by the console, unless otherwise stated using the [SUDO] prefix,
+    # in which case they are executed by the player.
+    # 
+    # Available placeholders for the commands are the following:
+    #    * [name]: name of the player
+    # 
+    # Here are some examples of valid commands to execute:
+    #    * '[SUDO] bbox version'
+    #    * 'bsbadmin deaths set [player] 0'
+    # 
+    # Note that player-executed commands might not work, as these commands can be run with said player being offline.
+    on-join: []
+    # list of commands to run when a player leaves.
+    # These commands are run by the console, unless otherwise stated using the [SUDO] prefix,
+    # in which case they are executed by the player.
+    # 
+    # Available placeholders for the commands are the following:
+    #    * [name]: name of the player
+    # 
+    # Here are some examples of valid commands to execute:
+    #    * '[SUDO] bbox version'
+    #    * 'bsbadmin deaths set [player] 0'
+    # 
+    # Note that player-executed commands might not work, as these commands can be run with said player being offline.
+    on-leave: []
+    # List of commands that should be executed when the player respawns after death if Flags.ISLAND_RESPAWN is true.
+    # These commands are run by the console, unless otherwise stated using the [SUDO] prefix,
+    # in which case they are executed by the player.
+    # 
+    # Available placeholders for the commands are the following:
+    #    * [name]: name of the player
+    # 
+    # Here are some examples of valid commands to execute:
+    #    * '[SUDO] bbox version'
+    #    * 'bsbadmin deaths set [player] 0'
+    # 
+    # Note that player-executed commands might not work, as these commands can be run with said player being offline.
+    # Added since 1.14.0.
+    on-respawn: []
+  sethome:
+    nether:
+      # Allow setting home in the nether. Only available on nether islands, not vanilla nether.
+      allow: true
+      require-confirmation: true
+    the-end:
+      # Allow setting home in the end. Only available on end islands, not vanilla end.
+      allow: true
+      require-confirmation: true
+  deaths:
+    # Whether deaths are counted or not.
+    counted: true
+    # Maximum number of deaths to count. The death count can be used by add-ons.
+    max: 10
+    # When a player joins a team, reset their death count
+    team-join-reset: true
+    # Reset player death count when they start reset
+    reset-on-new-island: true
+protection:
+  # Geo restrict mobs.
+  # Mobs that exit the protected space where they were spawned will be removed.
+  geo-limit-settings: []
+  # SkyGrid blocked mobs.
+  # List of mobs that should not spawn in SkyGrid.
+  block-mobs: []
+  # Invincible visitors. List of damages that will not affect visitors.
+  # Make list blank if visitors should receive all damages
+  invincible-visitors: []
+do-not-edit-these-settings:
+  # These settings should not be edited
+  reset-epoch: 0

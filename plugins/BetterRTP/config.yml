@@ -3,7 +3,17 @@
 
 Language-File: en.yml
 Settings:
+  Logger:
+    Enabled: true # Log all things rtp related to the log.log file
+    LogToConsole: false
+    Format: yyyy-MM-dd HH:mm:ss
   Respect:
+    MinePlots: false
+    Pueblos: false
+    SaberFactions: false
+    HuskTowns: false
+    FactionsBridge: false
+    CrashClaim: false
     WorldGuard: false
     GriefPrevention: false
     Towny: false
@@ -35,6 +45,7 @@ Settings:
     Enabled: true
   DisableUpdater: false
 Default:
+  RTPOnDeath: false
   UseWorldBorder: false
   Biomes: []
   MaxRadius: 1000

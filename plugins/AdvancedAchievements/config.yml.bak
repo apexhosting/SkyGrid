@@ -7,7 +7,7 @@
 # Only spaces, NO tabs. Don't forget the indents (2 spaces per indentation level).
 # To check syntax errors in your file, use: https://yaml-online-parser.appspot.com
 # Default config: https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-plugin/src/main/resources/config.yml
-# If you want to help the project, feel free to check our GitHub: https://github.com/PyvesB/AdvancedAchievements
+# If you want to help the project, feel free to check our GitHub: https://github.commo/PyvesB/AdvancedAchievements
 # Visit the wiki for some valuable additional documentation: https://github.com/PyvesB/AdvancedAchievements/wiki
 # For donations use: https://www.paypal.com/cgi-bin/webscr?hosted_button_id=7KTQYC4YT52NQ&cmd=_s-xclick
 
@@ -334,7 +334,6 @@ Kills:
       Name: kills_1_zombie
       DisplayName: The Walking Dead
       Reward:
-        Money: 1         
         Item: diamond 1
   # Mythic Mobs 'Display' parameter. Change & to §.
   §2Skeletal Knight:
@@ -378,7 +377,7 @@ Crafts:
       Name: craft_1_blade
       DisplayName: Blacksmith Apprentice
       Reward:
-        Money: 2
+        Item: diamond 2
     100:      
       Goal: Craft 100 swords.
       Message: Next craft, Excalibur?
@@ -804,7 +803,7 @@ Custom:
       Name: customs_votes_10
       DisplayName: Server fan
       Reward:
-        Money: 5
+        Item: diamond 5
     
 #==========================OOOO=OOOO==========================#
 # VIII-------------------------0-------------------------VIII #

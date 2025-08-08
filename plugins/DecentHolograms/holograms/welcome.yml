@@ -1,0 +1,24 @@
+location: skygrid_world:-4.610:131.200:-61.553
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b&lSKYGRID'
+    height: 0.3
+  - content: '&eWelcome to our &bskygrid &eserver!'
+    height: 0.3
+  - content: '&9Are up to the &cchallenge?'
+    height: 0.3
+  - content: '&7'
+    height: 0.3
+  - content: '&eSurviving in an infinite world of'
+    height: 0.3
+  - content: '&efloating blocks!'
+    height: 0.3
+  - content: '#ICON: grass_block'
+    height: 0.6
+  actions: {}

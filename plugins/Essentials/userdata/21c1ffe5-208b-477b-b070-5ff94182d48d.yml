@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 142.90.195.4
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754689681983
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754689698490
+  login: 1754689474357
+money: '0'
+last-account-name: MerKaiRain
+lastlocation:
+  world: 382189bd-21ad-4a04-8444-6ebc6ebd32e2
+  world-name: skygrid-world
+  x: 0.5
+  y: 129.0
+  z: 2000.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 2f0a5045-c75a-4818-a5f3-d45922127fea
+  world-name: skygrid_world
+  x: -9.5
+  y: 127.0
+  z: -66.5
+  yaw: -40.4986572265625
+  pitch: 2.850037097930908

@@ -1,0 +1,12 @@
+location: skygrid_world:-9.316:129.542:-60.546
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&7CLICK TO GO'
+    height: 0.3
+  actions: {}

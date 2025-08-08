@@ -2,204 +2,111 @@
 
 last-created-npc-id: 4
 npc:
-  '3':
-    metadata:
-      cached-skin-uuid: b4e6d297-cfba-469a-a423-4ffb8da70c39
-      cached-skin-uuid-name: apexhosting
-    name: §4§lNETHER §7[RCLICK]
-    uuid: f64592b6-554b-43d3-b18d-e874455f5f13
-    traits:
-      type: PLAYER
-      spawned: true
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        hideErrorMessages: false
-        commands:
-          '0':
-            command: mvtp skygrid_overworld_nether
-            hand: RIGHT
-            player: true
-            op: true
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-      skintrait:
-        fetchDefaultSkin: true
-        signature: XNw9FMXyYQwLJ5feDSqAfz5nWIp1FKHKhUfAov8zt/1bdZXlIvmP8Y9jSFtgfkQHuHlzild1r/MStwB15iVjd2qay0FAb2ZmfvRYM593QvyrTauOlKxQ4E9yGHBiFjgff7VxAcYb8FqracjscvpNA+Ao7+5FHhP/FcfzLp41AndEg5PDc3c+KRLS7SfcHV2SY0vgtsKrgDz1FmI3wjEvf2MuDbznLDFVbxzPGf62KgJ7eUxli8hjRXwqvE3U5cWeTxXs+By9l/YUPZi/jjy7wZEUzV1nxVII0qFp5t6rFSeWZHqLMMmdDI0tvE2DHS4bghHAnGzY3WSNJPVvwypbnixzMZVN3a8BXYoRQ8ggyS/5Wc7c8eR0b4kF4iGsz7Ze+Q0EMhBAWizNNLrTlTex2wQSJFMa2WQ+0r7mTBIbFfZT72kCsFxEqgmWZGAwcNb1IyCac04mwmNZd4/S0oaqpyfLxvi7clbxV7zjQimEeruIv5cl/Ins8YMI0SMKOFnWjebnSBl0y68Q9GJjDu4sNrDTT2xVfe/NgDb4Co7krCNjF5IYzUN2qczj9E3iEL0QBqcl+UP086WQPPQT7l6ZkEXBiIQrRPkr3fqswycecuy3KrgJcEeqDKASpjlWtdY7GneZUtcHnFYwrUU1QhMyzLpsErBinaqv8gAUd3bR1eM=
-        skinName: apexhosting
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTY3NDU2ODIwNzI4NSwKICAicHJvZmlsZUlkIiA6ICJiNGU2ZDI5N2NmYmE0NjlhYTQyMzRmZmI4ZGE3MGMzOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcGV4SG9zdGluZyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iZmQyMzE5MDNmODMxOTFhYzY1YjNjZjg3MTljYmU0NjNkZTUyZDcwMzk5ZTMxODJlY2I2YjMxNTY5MmI1ZWRiIgogICAgfQogIH0KfQ==
-        updateSkins: false
-      location:
-        bodyYaw: 134.67987
-        world: skygrid_world
-        x: '9.4946'
-        y: '127.0'
-        z: '3.3392'
-        yaw: '134.6799'
-        pitch: '3.4494'
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      hologramtrait:
-        direction: BOTTOM_UP
-        lineHeight: -1.0
-      age:
-        age: 0
-        locked: true
-    traitnames: scoreboardtrait,inventory,hologramtrait,mounttrait,owner,spawned,type,commandtrait,age,location,skintrait
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
-  '2':
-    metadata:
-      cached-skin-uuid: b4e6d297-cfba-469a-a423-4ffb8da70c39
-      cached-skin-uuid-name: apexhosting
-    name: §3§lTHE END §7[RCLICK]
-    uuid: 9e704e7a-32a1-466e-b779-3bb2ca63f434
-    traits:
-      type: PLAYER
-      spawned: true
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        hideErrorMessages: false
-        commands:
-          '0':
-            command: mvtp skygrid_overworld_the_end
-            hand: RIGHT
-            player: true
-            op: true
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-      skintrait:
-        fetchDefaultSkin: true
-        signature: XNw9FMXyYQwLJ5feDSqAfz5nWIp1FKHKhUfAov8zt/1bdZXlIvmP8Y9jSFtgfkQHuHlzild1r/MStwB15iVjd2qay0FAb2ZmfvRYM593QvyrTauOlKxQ4E9yGHBiFjgff7VxAcYb8FqracjscvpNA+Ao7+5FHhP/FcfzLp41AndEg5PDc3c+KRLS7SfcHV2SY0vgtsKrgDz1FmI3wjEvf2MuDbznLDFVbxzPGf62KgJ7eUxli8hjRXwqvE3U5cWeTxXs+By9l/YUPZi/jjy7wZEUzV1nxVII0qFp5t6rFSeWZHqLMMmdDI0tvE2DHS4bghHAnGzY3WSNJPVvwypbnixzMZVN3a8BXYoRQ8ggyS/5Wc7c8eR0b4kF4iGsz7Ze+Q0EMhBAWizNNLrTlTex2wQSJFMa2WQ+0r7mTBIbFfZT72kCsFxEqgmWZGAwcNb1IyCac04mwmNZd4/S0oaqpyfLxvi7clbxV7zjQimEeruIv5cl/Ins8YMI0SMKOFnWjebnSBl0y68Q9GJjDu4sNrDTT2xVfe/NgDb4Co7krCNjF5IYzUN2qczj9E3iEL0QBqcl+UP086WQPPQT7l6ZkEXBiIQrRPkr3fqswycecuy3KrgJcEeqDKASpjlWtdY7GneZUtcHnFYwrUU1QhMyzLpsErBinaqv8gAUd3bR1eM=
-        skinName: apexhosting
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTY3NDU2ODIwNzI4NSwKICAicHJvZmlsZUlkIiA6ICJiNGU2ZDI5N2NmYmE0NjlhYTQyMzRmZmI4ZGE3MGMzOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcGV4SG9zdGluZyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iZmQyMzE5MDNmODMxOTFhYzY1YjNjZjg3MTljYmU0NjNkZTUyZDcwMzk5ZTMxODJlY2I2YjMxNTY5MmI1ZWRiIgogICAgfQogIH0KfQ==
-        updateSkins: false
-      location:
-        bodyYaw: 134.67987
-        world: skygrid_world
-        x: '13.5281'
-        y: '127.0'
-        z: '-0.6063'
-        yaw: '134.6799'
-        pitch: '3.4473'
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      hologramtrait:
-        direction: BOTTOM_UP
-        lineHeight: -1.0
-      age:
-        age: 0
-        locked: true
-    traitnames: scoreboardtrait,inventory,hologramtrait,mounttrait,spawned,owner,type,commandtrait,age,location,skintrait
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
-  '1':
-    metadata:
-      cached-skin-uuid: b4e6d297-cfba-469a-a423-4ffb8da70c39
-      cached-skin-uuid-name: apexhosting
-    name: §a§lWORLD §7[RCLICK]
-    uuid: 734bffb1-d428-4c9e-b786-aa3a74bca53d
-    traits:
-      type: PLAYER
-      spawned: true
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        hideErrorMessages: false
-        commands:
-          '0':
-            command: mvtp skygrid_overworld
-            hand: RIGHT
-            player: true
-            op: true
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-      skintrait:
-        fetchDefaultSkin: true
-        signature: XNw9FMXyYQwLJ5feDSqAfz5nWIp1FKHKhUfAov8zt/1bdZXlIvmP8Y9jSFtgfkQHuHlzild1r/MStwB15iVjd2qay0FAb2ZmfvRYM593QvyrTauOlKxQ4E9yGHBiFjgff7VxAcYb8FqracjscvpNA+Ao7+5FHhP/FcfzLp41AndEg5PDc3c+KRLS7SfcHV2SY0vgtsKrgDz1FmI3wjEvf2MuDbznLDFVbxzPGf62KgJ7eUxli8hjRXwqvE3U5cWeTxXs+By9l/YUPZi/jjy7wZEUzV1nxVII0qFp5t6rFSeWZHqLMMmdDI0tvE2DHS4bghHAnGzY3WSNJPVvwypbnixzMZVN3a8BXYoRQ8ggyS/5Wc7c8eR0b4kF4iGsz7Ze+Q0EMhBAWizNNLrTlTex2wQSJFMa2WQ+0r7mTBIbFfZT72kCsFxEqgmWZGAwcNb1IyCac04mwmNZd4/S0oaqpyfLxvi7clbxV7zjQimEeruIv5cl/Ins8YMI0SMKOFnWjebnSBl0y68Q9GJjDu4sNrDTT2xVfe/NgDb4Co7krCNjF5IYzUN2qczj9E3iEL0QBqcl+UP086WQPPQT7l6ZkEXBiIQrRPkr3fqswycecuy3KrgJcEeqDKASpjlWtdY7GneZUtcHnFYwrUU1QhMyzLpsErBinaqv8gAUd3bR1eM=
-        skinName: apexhosting
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTY3NDU2ODIwNzI4NSwKICAicHJvZmlsZUlkIiA6ICJiNGU2ZDI5N2NmYmE0NjlhYTQyMzRmZmI4ZGE3MGMzOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcGV4SG9zdGluZyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iZmQyMzE5MDNmODMxOTFhYzY1YjNjZjg3MTljYmU0NjNkZTUyZDcwMzk5ZTMxODJlY2I2YjMxNTY5MmI1ZWRiIgogICAgfQogIH0KfQ==
-        updateSkins: false
-      location:
-        bodyYaw: 134.50977
-        world: skygrid_world
-        x: '11.5254'
-        y: '127.0'
-        z: '1.5435'
-        yaw: '134.5098'
-        pitch: '3.0088'
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      hologramtrait:
-        direction: BOTTOM_UP
-        lineHeight: -1.0
-      age:
-        age: 0
-        locked: true
-    traitnames: scoreboardtrait,inventory,hologramtrait,mounttrait,owner,spawned,type,commandtrait,age,location,skintrait
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
   '4':
     metadata:
-      cached-skin-uuid: b4e6d297-cfba-469a-a423-4ffb8da70c39
-      cached-skin-uuid-name: apexhosting
+      cached-skin-uuid: 21c1ffe5-208b-477b-b070-5ff94182d48d
+      cached-skin-uuid-name: merkairain
     name: §d§lSKY§7§lVERSE
     uuid: 9ba8f9bc-53e4-416d-99ab-dc0f95362ef2
     traits:
-      age:
-        age: 0
-        locked: true
-      skintrait:
-        fetchDefaultSkin: true
-        signature: ZYgQEid6+r4/l34Vmkgw/wZRGTriod99mk4EIH9jImBrJWyanmde8draA7MStbeiapjzuc2ahRFO0P1cgtxhxZh7EvhA0a784rCNhVH2Y1T4tEQffYoThPieRagTI2gb/W14a3/NwWWQHbiJsQX/EUFxZZdT41Df29EoKxKu/GGl8jKJl/F5iSTzwWQVJPipk1sAd8wEjcNpG974CAaYwHFlatQDikrAgKcReNY/hL631W9pWdW5Ji9AJJMsYCD2h3QHLgrH3i9Hxl7xeDTw0ksWbSjr9WHMwCMfRrX1bjiPZ3tjLD1Mm1EJt/azeSPFppXT7Hk7iS7D9Xi14L+D6oR4RdJ8Lay+uNmoDiUtU+EiUFG76Ds3rWQSasY2xsHWYkI4QDUOwl7+8ETlaQjSWr6yMtsurtlGV1IPDFQG+FepKCH5K0oHxFkkzBFNbmjGD234cufsfgeejD6a7SxiZbPImguZCe1xcUY7wZZqDiKXXlWumgGyO1aNSoOsMvUTad2LxKqg3M9KkLbvn202cmzF0NgKaEwnnnr9OxpAKZC2JvhsF5hpRspUS1ouADIl0kowTPETm/smhKyVxCkZg3sbpzj+jVDbMhgmXgLtAvVR6lIfKangCiMj31KG06WjAI6Y9mZD86Pxvq4J9G8sCoNFOUrzzPr+vnmqZRXRZaE=
-        skinName: apexhosting
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTY3NDg1MTIzNDkwNSwKICAicHJvZmlsZUlkIiA6ICJiNGU2ZDI5N2NmYmE0NjlhYTQyMzRmZmI4ZGE3MGMzOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcGV4SG9zdGluZyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iZmQyMzE5MDNmODMxOTFhYzY1YjNjZjg3MTljYmU0NjNkZTUyZDcwMzk5ZTMxODJlY2I2YjMxNTY5MmI1ZWRiIgogICAgfQogIH0KfQ==
-        updateSkins: false
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      lookclose:
+        range: 5.0
+        enabled: true
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      owner:
+        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
       location:
-        bodyYaw: -179.93907
+        bodyYaw: -16.785896
         world: skygrid_world
-        x: '-9.3062'
-        y: '127.0'
-        z: '-60.5295'
-        yaw: '-179.9391'
-        pitch: '3.7498'
+        x: -9.3062
+        y: 127.0
+        z: -60.5295
+        yaw: -16.7859
+        pitch: 1.3936
+      spawned: true
+      skintrait:
+        signature: sESGg3T8VisF9AkQxH/8A7weuAgOg3c8s0YRwbaUegwKQFLEzxTI/ohTt6SpI23sFvDnHdZ7lFrsjJxPPgOOtaaydEwJlDlTfPaOkAMiLBbxuyZPkB/Sg1B7MMQ342XR38QsVdx1ZuNMV8aGpf+0SfDtfZZFfJkaLMjrmGf/zHWdQjb8UG4ZJrkh4xA+wK9etAAu1Xx6p2DY7RsK3kMPmR/ibAoQFLRrjuyWcOJFIYSswynCwGavqY2YsqTvoqsWCyxoDcwv31yuX1MlG0hlhIEh75NIVD2gJkfNcVvVjkCERsBDxAhI/12tWz+pYNGbNvhPxWf8h9nOwsJqGZg+q9Rs6hc4FnNOVSTzG0gl3U07VjzEB4tSGtqKvsHkmW2eLGQFLpWjqvAyY/5NoIdrU24KQ/TruUQJbdUFsWdRmXFJPAyJC5ObtjmH0uP9YM+/13IpdAxqdh1Qh4UXFCpjWzloU8KYGPuANmVHKXy8gWZ8UuVXJOHLp7xrCVkSqasg8YZNOloT985X/3PJxyScoHYKOi9L/Y924YYrnu1ld97PfHRrAFw1t1uBLAH+NXHR5De+sfRKXdyBLTNByY3eds9DHAiflXeR2LTxKviVPeNbl/CMSDGEbiLmEScX8XRl7hvkBYt7tIy1xqBBCEQisXcXh35JDyul/ieW9Ow2hj0=
+        skinName: MerKaiRain
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1MTA1OTk0NzY0OSwKICAicHJvZmlsZUlkIiA6ICIyMWMxZmZlNTIwOGI0NzdiYjA3MDVmZjk0MTgyZDQ4ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZXJLYWlSYWluIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJkMjJhNDQxNTQ0MjUyYjE2NzE1ZDJlMWRhZDhkOTIwYTc2YzFkMDk2NTQ1ZmNjMTk2ZTQyOGIyNGMwNjUwZGQiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FmZDU1M2IzOTM1OGEyNGVkZmUzYjhhOWE5MzlmYTVmYTRmYWE0ZDlhOWMzZDZhZjhlYWZiMzc3ZmEwNWMyYmIiCiAgICB9CiAgfQp9
       commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        hideErrorMessages: false
         commands:
           '0':
             command: warp skyverse
             hand: RIGHT
             player: true
+            npc: false
             op: true
             cooldown: 0
             globalcooldown: 0
             n: -1
             delay: 0
+            cost: -1.0
+            experienceCost: -1
+    traitnames: scoreboardtrait,owner,spawned,rotationtrait,commandtrait,mounttrait,skintrait,lookclose,location,type,inventory,age
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '1':
+    metadata:
+      cached-skin-uuid: 382cd847-0eec-488b-8432-68f919e69846
+      cached-skin-uuid-name: meradd
+    name: '&b&lTP to Skygrid'
+    uuid: 734bffb1-d428-4c9e-b786-aa3a74bca53d
+    traits:
       type: PLAYER
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
       owner:
         uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
+      commandtrait:
+        commands:
+          '0':
+            command: skygrid
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 5.0
+        enabled: true
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+      location:
+        bodyYaw: 138.4526
+        world: skygrid_world
+        x: 11.5254
+        y: 127.0
+        z: 1.5435
+        yaw: 133.1341
+        pitch: 30.3082
       spawned: true
-    traitnames: scoreboardtrait,inventory,mounttrait,spawned,owner,type,commandtrait,age,location,skintrait
+      skintrait:
+        signature: Q0svhiEdv9pWXMmk5fJD06PYCIE3nyUeNS3qzS/FsuiE2eEKjtFr7mg12NVBH9o73Do1XOH2CqcHXk638Z7imthjTa8udeepr8scMMcKS2N2tbtbHJDtmRV6fnlvur/j5LmMYVp98kFSdA2whfFAmT4PX0un466B8ivk+VfAXb5s9H0VdkyE2h4GNTqas5EhynnZIKPgO4gjBIFxgyT9S/WvQlGTlAwt9MvuIJI3HZIE7h/dBL16m1Ox21oJPIMP+6FyhQj+HW79OkXlsM9SQhw1+n3JfwhQ+BZQy2kdX81f1zEwx3g53s3cAknyY3FCgq6M8konLYSoNQMBzG58JH33HA72+qUDTAi/+OWicc9LtCNZtL1wrC1bQBDocsEL+JG7afcttDgutgbtM/TlCEO1dBFrISca4s9D2h2K3r35gdnir95X98/BWEHSg239hvaG9RIQCzVSkc1Bx8WWA1CbdLUj1dCAM+uNDwebpRMvzeBSthZx3sf2kl/QMxB6Iiv/vIKVJ8G7yXaM3x1rwqM6vm9VN6cELmPdLkcZgsQbWrx5dTnrYWajTOfrjBYm6l9bjma2SyJqK94rJAYaviSztcxFeasFiiaFx0rYSjjpCVAioWCeMR3Up2bz3V4mK1zBlY5KmdFTM7MfgS52DnHVWU+pcHCFWW4Gwn6gaik=
+        skinName: Meradd
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1MTA1OTgxMTYyNSwKICAicHJvZmlsZUlkIiA6ICIzODJjZDg0NzBlZWM0ODhiODQzMjY4ZjkxOWU2OTg0NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZXJhZGQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFhNzJhN2Y1MGNkZWM3YjZjODk1MzI0YWY4YWY4ZDY0MGQwOGYwMjgwNjU3MmRkNjkzZWVkOGIwZDlkOTMyNCIKICAgIH0KICB9Cn0=
+    traitnames: scoreboardtrait,owner,spawned,rotationtrait,commandtrait,mounttrait,skintrait,lookclose,type,inventory,hologramtrait,location,age
     navigator:
-      speedmodifier: '1.0'
+      speedmodifier: 1.0
       avoidwater: false
-      usedefaultstuckaction: true
+      usedefaultstuckaction: false

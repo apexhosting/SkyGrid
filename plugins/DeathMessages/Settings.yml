@@ -1,5 +1,10 @@
-# DeathMessages by MrShawn
+# DeathMessages by Dreeam__ (Original by MrShawn/Joshb_/CosmoConsole[DeathMessagesPrime Author])
 #
+# Check plugin version update
+Check-Update:
+  Enabled: true
+  DEV-Version: false
+
 # Disable the default messages from minecraft
 Disable-Default-Messages: true
 
@@ -25,8 +30,20 @@ Hooks:
   WorldGuard:
     Enabled: true
 
-  # If DiscordBotAPI (https://www.spigotmc.org/resources/discordbotapi.86518/) or DiscordSRV
-  # (https://www.spigotmc.org/resources/discordsrv.18494/)is installed, and enabled here.
+  # If CombatLogX is found, enable the hook
+  # Enable/Disable CombatLogX hook
+  CombatLogX:
+    Enabled: true
+
+  # If SayanVanish is found, enable the hook
+  # Enable/Disable SayanVanish hook
+  SayanVanish:
+    Enabled: true
+    # String used to replace the vanished player name in the message
+    # Allow to use HEX color in DeathMessagesModern
+    VanishedName: Unknown
+
+  # If DiscordSRV (https://www.spigotmc.org/resources/discordsrv.18494/) is installed, and enabled here.
   # To get the Guild ID and Channel-IDs, you must have developer mode enabled in discord. Then, you will right-click the
   # guild and click on "Copy ID". Then, you will right-click the channel you want to send the messages to and again, click
   # "Copy ID". The format for the list of Channels is: "guild_ID:channel_ID"
@@ -39,7 +56,7 @@ Hooks:
       Player:
         Enabled: true
         Channels:
-          - "218258614192450048:827286062147837621"
+        - 218258614192450048:827286062147837621
       Mob:
         Enabled: true
         Channels: []
@@ -53,15 +70,17 @@ Hooks:
     World-Whitelist:
       Enabled: false
       Worlds:
-        - test1
-        - test2
+      - test1
+      - test2
 
-  # If you run a bungee server that you would like to send death messages to other servers, enable this
+  # BungeeCord / Waterfall / Velocity Hook
+  # Enable to broadcast death messages to other servers
+  # Require to install DeathMessages in every backend server
   Bungee:
     Enabled: false
     # The server name that other servers will see
     Server-Name:
-      # Should the plugin set the server name from the bungee config?
+      # Should the plugin set the server name defined in the bungee / velocity config?
       Get-From-Bungee: false
       # Ignored if Get-From-Bungee is enabled.
       Display-Name: lobby
@@ -69,10 +88,10 @@ Hooks:
       # If enabled, the messages will only send to specified servers you list in the Servers section.
       # If disabled, messages will send to all servers you have the plugin installed on.
       Enabled: false
-      # Get the server names from your config.yml in bungee
+      # Get the server names from your bungeecord / velocity config
       Servers:
-        - lobby
-        - survival
+      - lobby
+      - survival
 
 
 # If enabled, user data will be saved. (Blacklist, and /dm toggle data)
@@ -113,11 +132,19 @@ Death-Listener-Priority: HIGH
 # If enabled, if mobs that have any specified characters from If-Contains, the default mob name will be displayed.
 Rename-Mobs:
   Enabled: true
-  If-Contains: "♡♥❤■"
+  If-Contains: ♡♥❤■
 
 # If enabled, mobs will always default to their entity name. Display names will always be ignored. (Besides players)
 Disable-Named-Mobs: false
 
+# If enabled, player killed by ender dragon will use death message of
+# `Natural-Cause.Dragon-Breath. instead of `Natural-Cause.Melee`
+Fix-MC-84595: false
+
+# If enabled, if the item/mob has no custom name, the display of the name will base on player's client locale.
+I18N-Display:
+  Item-Name: true
+  Mob-Name: true
 Expire-Last-Damage:
   # How long until the last mob that damaged a player expires? (Becomes a natural death cause)
   # Default: 7
@@ -135,18 +162,17 @@ Per-World-Messages: false
 # and not used in the code.
 # If a world a player dies in is not specified, it will only broadcast to the world the player died in.
 World-Groups:
-  1:
-    - world
-    - world_nether
-    - world_the_end
+  '1':
+  - world
+  - world_nether
+  - world_the_end
 
 # Worlds that death messages will never be sent to.
 # Regardless of any other settings, messages will never be sent on these worlds.
 # If a world listed below belongs in a world group. Still, the messages will never be sent to any world.
 Disabled-Worlds:
-  - someDisabledWorld1
-  - someOtherDisabledWorld
-
+- someDisabledWorld1
+- someOtherDisabledWorld
 Private-Messages:
   # All messages will still be sent to the console log no matter the setting.
   # Discord messages will be effected depending on if the below settings are changed.
@@ -172,10 +198,21 @@ Cooldown: 0
 # a Weapon Kill. Not a melee kill.
 # REGEX is required here.
 Custom-Item-Display-Names-Is-Weapon:
-  - '&6SUPER\sCOOL\sGOLDEN\sAPPLE'
-  - 'SICKNAME'
+- '&6SUPER\sCOOL\sGOLDEN\sAPPLE'
+- SICKNAME
 
 # Any item materials you list here will return a weapon kill. Not a melee kill
 # Material names are listed here https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 Custom-Item-Material-Is-Weapon:
-  - 'ACACIA_FENCE'
+- ACACIA_FENCE
+
+# Custom kill/suicide commands
+
+# If your plugins use custom kill or suicide like commands, add them to this list
+# When players die using command from the list, then use `Natural-Cause.Suicide` as the death message
+Custom-Suicide-Commands:
+- /kill
+- /suicide
+
+# Debug toggle for developer, don't touch!
+Debug: false
